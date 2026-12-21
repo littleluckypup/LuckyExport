@@ -6,7 +6,8 @@
 ## IconTexture: Interface\Vehicles\UI-Vehicles-Button-Exit-Up
 ## X-Category: Interface Enhancements
 ## X-License: MIT
-## X-Website: https://github.com/LittleLuckyPup/LuckyExport
+## X-Website: https://github.com/littleluckypup/LuckyExport
+## X-Curse-Project-ID: 1892836
 ## SavedVariables: LuckyExportDB
 
 Core.lua
