@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: LuckyExport
+## Notes: Comprehensive WoW: Forever character exporter with built-in in-game viewer and offline HTML dashboard
+## Author: LittleLuckyPup
+## Version: 1.5.8
+## IconTexture: Interface\Vehicles\UI-Vehicles-Button-Exit-Up
+## X-Category: Interface Enhancements
+## X-License: MIT
+## X-Website: https://github.com/LittleLuckyPup/LuckyExport
+## SavedVariables: LuckyExportDB
+
+Core.lua
+Collectors.lua
+CollectorsExtra.lua
+Formatter.lua
+UI.lua
+ViewerUI.lua

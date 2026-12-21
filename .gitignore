@@ -1,0 +1,15 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local build/export artifacts
+*.zip
+LuckyExport_*.md
+LuckyExport_*.json
+LuckyExport.lua
+LuckyExport.lua.bak

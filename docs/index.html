@@ -1,0 +1,2571 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LuckyExport Viewer v1.5.8 — WoW: Forever</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2064%2064%22%20width%3D%2238%22%20height%3D%2238%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20role%3D%22img%22%20aria-label%3D%22Vehicle%20Exit%20Icon%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22veRim%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f3d48a%22/%3E%20%3Cstop%20offset%3D%2248%25%22%20stop-color%3D%22%23b58636%22/%3E%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%235c3e14%22/%3E%20%3C/linearGradient%3E%20%3CradialGradient%20id%3D%22veFace%22%20cx%3D%2242%25%22%20cy%3D%2232%25%22%20r%3D%2268%25%22%3E%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23e34234%22/%3E%20%3Cstop%20offset%3D%2258%25%22%20stop-color%3D%22%23a81611%22/%3E%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%235c0806%22/%3E%20%3C/radialGradient%3E%20%3ClinearGradient%20id%3D%22veGloss%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.42%22/%3E%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22/%3E%20%3C/linearGradient%3E%20%3ClinearGradient%20id%3D%22veArrow%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fff8d6%22/%3E%20%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23ffd55a%22/%3E%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e09419%22/%3E%20%3C/linearGradient%3E%20%3C/defs%3E%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230.5%22%20fill%3D%22%231a0e08%22/%3E%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2229%22%20fill%3D%22url%28%23veRim%29%22/%3E%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2224.5%22%20fill%3D%22%233a0705%22/%3E%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2223%22%20fill%3D%22url%28%23veFace%29%22/%3E%20%3Cellipse%20cx%3D%2232%22%20cy%3D%2220%22%20rx%3D%2216.5%22%20ry%3D%229.5%22%20fill%3D%22url%28%23veGloss%29%22/%3E%20%3Cpath%20d%3D%22M29%2019H19.5C17.8%2019%2016.5%2020.3%2016.5%2022V42C16.5%2043.7%2017.8%2045%2019.5%2045H29%22%20fill%3D%22none%22%20stroke%3D%22%233c0604%22%20stroke-width%3D%225.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%20%3Cpath%20d%3D%22M29%2019H19.5C17.8%2019%2016.5%2020.3%2016.5%2022V42C16.5%2043.7%2017.8%2045%2019.5%2045H29%22%20fill%3D%22none%22%20stroke%3D%22url%28%23veArrow%29%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%20%3Cpath%20d%3D%22M26%2032H45.5M38%2023.5L47.5%2032L38%2040.5%22%20fill%3D%22none%22%20stroke%3D%22%233c0604%22%20stroke-width%3D%226.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%20%3Cpath%20d%3D%22M26%2032H45.5M38%2023.5L47.5%2032L38%2040.5%22%20fill%3D%22none%22%20stroke%3D%22url%28%23veArrow%29%22%20stroke-width%3D%224.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%20%3C/svg%3E">
+<style>
+  :root {
+    --baby-blue: #89CFF0;
+    --baby-blue-dim: rgba(137, 207, 240, 0.16);
+    --purple: #7C3AED;
+    --purple-light: #A78BFA;
+    --purple-dim: rgba(124, 58, 237, 0.18);
+
+    --bg: #0b0e17;
+    --bg-elevated: #121726;
+    --bg-card: #161d30;
+    --bg-input: #0e1320;
+    --border: rgba(137, 207, 240, 0.16);
+    --border-strong: rgba(137, 207, 240, 0.34);
+    --text: #eef4ff;
+    --text-muted: #93a3c0;
+    --text-dim: #667594;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+
+    --q-0: #9d9d9d;
+    --q-1: #eef4ff;
+    --q-2: #1eff00;
+    --q-3: #3fa2ff;
+    --q-4: #c678ff;
+    --q-5: #ff9c2a;
+    --q-6: #e6cc80;
+    --q-7: #00ccff;
+
+    --ok: #34d399;
+    --warn: #fbbf24;
+    --danger: #f87171;
+  }
+
+  [data-theme="light"] {
+    --bg: #f1f6fc;
+    --bg-elevated: #ffffff;
+    --bg-card: #ffffff;
+    --bg-input: #f6f9fd;
+    --border: rgba(124, 58, 237, 0.16);
+    --border-strong: rgba(124, 58, 237, 0.38);
+    --text: #151c2e;
+    --text-muted: #4b5a78;
+    --text-dim: #7a89a8;
+    --shadow: 0 8px 24px rgba(18, 30, 58, 0.08);
+    --q-1: #151c2e;
+    --q-2: #118a00;
+    --q-3: #005ec4;
+    --q-4: #7c2ae8;
+    --q-5: #c96400;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.48;
+    min-height: 100vh;
+  }
+
+  code, pre, .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--bg-elevated) 92%, transparent);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    justify-content: space-between;
+  }
+
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-badge {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    filter: drop-shadow(0 3px 10px rgba(0, 0, 0, 0.45));
+  }
+  .brand-badge svg { display: block; width: 38px; height: 38px; }
+  .brand h1 { margin: 0; font-size: 17px; font-weight: 750; letter-spacing: -0.2px; }
+  .brand .sub { font-size: 12px; color: var(--text-muted); }
+
+  .top-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .char-select {
+    background: var(--bg-input);
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: 9px;
+    padding: 7px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    min-width: 195px;
+  }
+
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    color: var(--text);
+    padding: 7px 13px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+  .btn:hover { border-color: var(--baby-blue); transform: translateY(-1px); }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--baby-blue), var(--purple));
+    color: #0b0e17;
+    border: none;
+  }
+  .btn-primary:hover { filter: brightness(1.07); }
+  .btn-accent {
+    background: var(--purple-dim);
+    border-color: rgba(124, 58, 237, 0.45);
+    color: var(--text);
+  }
+  .btn-sm { padding: 5px 10px; font-size: 12px; }
+
+  .container { max-width: 1380px; margin: 0 auto; padding: 20px; }
+
+  .dropzone {
+    border: 2px dashed var(--border-strong);
+    border-radius: 18px;
+    background: radial-gradient(circle at top right, var(--purple-dim), transparent 55%),
+                radial-gradient(circle at bottom left, var(--baby-blue-dim), transparent 55%),
+                var(--bg-card);
+    padding: 46px 26px;
+    text-align: center;
+    transition: border-color 0.18s ease, transform 0.18s ease;
+    box-shadow: var(--shadow);
+    margin: 18px auto 24px;
+    max-width: 860px;
+  }
+  .dropzone.dragover {
+    border-color: var(--baby-blue);
+    transform: scale(1.01);
+    box-shadow: 0 0 0 4px rgba(137, 207, 240, 0.25);
+  }
+  .dropzone h2 { margin: 0 0 8px; font-size: 24px; font-weight: 750; }
+  .dropzone p { margin: 0 auto 18px; max-width: 640px; color: var(--text-muted); font-size: 14px; }
+  .drop-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 18px; }
+  .path-hint {
+    display: inline-block;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    padding: 7px 13px;
+    border-radius: 9px;
+    font-size: 12px;
+    color: var(--baby-blue);
+    word-break: break-all;
+  }
+  .format-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 16px; }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+  }
+  .pill-blue { background: var(--baby-blue-dim); border-color: rgba(137, 207, 240, 0.38); color: var(--baby-blue); }
+  [data-theme="light"] .pill-blue { color: #0b6391; }
+  .pill-purple { background: var(--purple-dim); border-color: rgba(124, 58, 237, 0.42); color: var(--purple-light); }
+  [data-theme="light"] .pill-purple { color: #5b21b6; }
+  .pill-ok { background: rgba(52, 211, 153, 0.15); border-color: rgba(52, 211, 153, 0.4); color: var(--ok); }
+  [data-theme="light"] .pill-ok { color: #047857; }
+  .pill-warn { background: rgba(251, 191, 36, 0.15); border-color: rgba(251, 191, 36, 0.4); color: var(--warn); }
+  [data-theme="light"] .pill-warn { color: #b45309; }
+  .pill-danger { background: rgba(248, 113, 113, 0.15); border-color: rgba(248, 113, 113, 0.4); color: var(--danger); }
+  [data-theme="light"] .pill-danger { color: #b91c1c; }
+
+  .hero {
+    background: linear-gradient(125deg, rgba(137, 207, 240, 0.12), rgba(124, 58, 237, 0.16)), var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: 16px;
+    padding: 18px 22px;
+    box-shadow: var(--shadow);
+    margin-bottom: 16px;
+  }
+  .hero-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 14px; }
+  .hero-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; }
+  .hero-title h2 { margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.4px; }
+  .hero-realm { color: var(--baby-blue); font-weight: 600; font-size: 14px; }
+  [data-theme="light"] .hero-realm { color: #0b6391; }
+  .hero-meta { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--text-muted); font-size: 13px; }
+  .hero-kpis { display: flex; flex-wrap: wrap; gap: 10px; }
+  .kpi { background: var(--bg-input); border: 1px solid var(--border); border-radius: 11px; padding: 8px 13px; min-width: 108px; }
+  .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-dim); font-weight: 700; }
+  .kpi-val { font-size: 16px; font-weight: 750; margin-top: 2px; }
+  .gold-text { color: #f6c445; }
+  [data-theme="light"] .gold-text { color: #9c6b00; }
+
+  .xp-wrap { margin-top: 14px; }
+  .xp-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-muted); margin-bottom: 5px; }
+  .bar-track { height: 9px; border-radius: 999px; background: var(--bg-input); border: 1px solid var(--border); overflow: hidden; position: relative; }
+  .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--purple), var(--baby-blue)); transition: width 0.3s ease; }
+  .bar-rested { position: absolute; top: 0; bottom: 0; background: rgba(137, 207, 240, 0.3); }
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+    padding: 6px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+  }
+  .tab-btn {
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-muted);
+    padding: 8px 13px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .tab-btn:hover { color: var(--text); background: var(--bg-input); }
+  .tab-btn.active {
+    background: linear-gradient(135deg, var(--baby-blue-dim), var(--purple-dim));
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+
+  .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+  .col-12 { grid-column: span 12; }
+  .col-8 { grid-column: span 8; }
+  .col-6 { grid-column: span 6; }
+  .col-4 { grid-column: span 4; }
+  @media (max-width: 960px) { .col-8, .col-6, .col-4 { grid-column: span 12; } }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    box-shadow: var(--shadow);
+  }
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid var(--border);
+  }
+  .card-title { margin: 0; font-size: 15px; font-weight: 750; display: flex; align-items: center; gap: 8px; }
+  .card-sub { font-size: 12px; color: var(--text-muted); }
+
+  .stat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 9px; }
+  .stat-box { background: var(--bg-input); border: 1px solid var(--border); border-radius: 10px; padding: 9px 11px; }
+  .stat-box .lbl { font-size: 11px; color: var(--text-dim); text-transform: uppercase; font-weight: 700; }
+  .stat-box .val { font-size: 16px; font-weight: 750; margin-top: 2px; }
+
+  .gear-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 9px; }
+  .gear-row {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .gear-row.empty-combat { border-color: rgba(251, 191, 36, 0.45); background: rgba(251, 191, 36, 0.06); }
+  .gear-row-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .slot-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-dim); }
+  .gear-name { font-size: 14px; font-weight: 700; }
+  .gear-extras { display: flex; flex-wrap: wrap; gap: 6px; font-size: 11.5px; color: var(--text-muted); }
+  .enchant-text { color: var(--ok); font-weight: 600; }
+  [data-theme="light"] .enchant-text { color: #047857; }
+  .gem-text { color: var(--baby-blue); }
+  [data-theme="light"] .gem-text { color: #0b6391; }
+
+  .q0 { color: var(--q-0); }
+  .q1 { color: var(--q-1); }
+  .q2 { color: var(--q-2); }
+  .q3 { color: var(--q-3); }
+  .q4 { color: var(--q-4); }
+  .q5 { color: var(--q-5); }
+  .q6 { color: var(--q-6); }
+  .q7 { color: var(--q-7); }
+
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-dim); font-weight: 700; }
+  tr.clickable { cursor: pointer; }
+  tr.clickable:hover { background: var(--baby-blue-dim); }
+  tr.current-row { background: var(--purple-dim); }
+
+  .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { background: var(--bg-input); border: 1px solid var(--border); border-radius: 8px; padding: 4px 9px; font-size: 12.5px; }
+  .tag strong { font-weight: 700; }
+  .tag-boe { border-color: rgba(52, 211, 153, 0.55); }
+
+  .input {
+    background: var(--bg-input);
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: 9px;
+    padding: 8px 12px;
+    font-size: 13px;
+    outline: none;
+  }
+  .input:focus { border-color: var(--baby-blue); box-shadow: 0 0 0 3px rgba(137, 207, 240, 0.16); }
+  .search-bar { width: 100%; max-width: 420px; }
+
+  .quest-zone { margin-bottom: 14px; }
+  .quest-zone h4 { margin: 0 0 7px; font-size: 13px; color: var(--baby-blue); text-transform: uppercase; letter-spacing: 0.4px; }
+  [data-theme="light"] .quest-zone h4 { color: #0b6391; }
+  .quest-item { background: var(--bg-input); border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; margin-bottom: 7px; }
+  .quest-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; align-items: center; }
+  .quest-obj { margin: 6px 0 0; padding-left: 16px; font-size: 12.5px; color: var(--text-muted); }
+  .quest-obj li.done { color: var(--ok); text-decoration: line-through; opacity: 0.85; }
+
+  .rep-row { margin-bottom: 10px; }
+  .rep-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
+  .rep-bar { height: 7px; border-radius: 999px; background: var(--bg-input); overflow: hidden; }
+  .rep-fill { height: 100%; border-radius: 999px; }
+  .rep-1, .rep-2 { background: #ef4444; }
+  .rep-3 { background: #f97316; }
+  .rep-4 { background: #eab308; }
+  .rep-5 { background: #22c55e; }
+  .rep-6 { background: #14b8a6; }
+  .rep-7 { background: #38bdf8; }
+  .rep-8 { background: #a855f7; }
+
+  .inv-cat { margin-bottom: 12px; }
+  .inv-cat-title { font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--purple-light); margin-bottom: 6px; }
+  [data-theme="light"] .inv-cat-title { color: #5b21b6; }
+
+  .macro-box {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 9px 11px;
+    margin-bottom: 8px;
+  }
+  .macro-box pre {
+    margin: 6px 0 0;
+    font-size: 11.5px;
+    color: var(--text-muted);
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  .check-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(146px, 1fr)); gap: 7px; margin-bottom: 12px; }
+  .check-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 9px;
+    font-size: 12.5px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .export-textarea {
+    width: 100%;
+    min-height: 360px;
+    background: var(--bg-input);
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: 10px;
+    padding: 12px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 12.5px;
+    resize: vertical;
+  }
+
+  .md-view { line-height: 1.6; }
+  .md-view h1 { font-size: 22px; margin: 0 0 10px; color: var(--baby-blue); }
+  .md-view h2 { font-size: 16px; margin: 18px 0 8px; padding-bottom: 5px; border-bottom: 1px solid var(--border); color: var(--purple-light); }
+  .md-view h3 { font-size: 14px; margin: 12px 0 6px; color: var(--baby-blue); }
+  [data-theme="light"] .md-view h1, [data-theme="light"] .md-view h3 { color: #0b6391; }
+  [data-theme="light"] .md-view h2 { color: #5b21b6; }
+  .md-view ul { margin: 4px 0 10px; padding-left: 20px; }
+  .md-view li { margin-bottom: 3px; font-size: 13.5px; }
+
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 8, 16, 0.72);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 16px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    width: 100%;
+    max-width: 720px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+  }
+  .modal h3 { margin: 0 0 8px; }
+  .modal textarea {
+    width: 100%;
+    min-height: 240px;
+    background: var(--bg-input);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 12px;
+    margin: 10px 0 12px;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--bg-card);
+    border: 1px solid var(--baby-blue);
+    color: var(--text);
+    padding: 10px 16px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: all 0.2s ease;
+    z-index: 200;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+
+  .empty-state { color: var(--text-muted); font-size: 13px; font-style: italic; padding: 6px 0; }
+  .hidden { display: none !important; }
+  .row-flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .mt-10 { margin-top: 10px; }
+  .mb-10 { margin-bottom: 10px; }
+
+  /* CurseForge Mods Showcase */
+  .cf-showcase {
+    margin-top: 26px;
+    background: linear-gradient(135deg, rgba(137, 207, 240, 0.09), rgba(124, 58, 237, 0.14)), var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+  }
+  .cf-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .cf-head h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 750;
+  }
+  .cf-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+  }
+  .cf-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 13px 15px;
+    border-radius: 12px;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    color: var(--text);
+    text-decoration: none;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .cf-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--baby-blue);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  }
+  .cf-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .cf-card-name {
+    font-size: 14.5px;
+    font-weight: 750;
+    color: var(--baby-blue);
+  }
+  [data-theme="light"] .cf-card-name { color: #0b6391; }
+  .cf-card-desc {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    line-height: 1.42;
+  }
+  .cf-card-link {
+    font-size: 12px;
+    font-weight: 650;
+    color: var(--purple-light);
+  }
+  [data-theme="light"] .cf-card-link { color: #5b21b6; }
+
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-badge" title="LuckyExport"><svg viewBox="0 0 64 64" width="38" height="38" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vehicle Exit Icon"> <defs> <linearGradient id="veRim" x1="0" y1="0" x2="1" y2="1"> <stop offset="0%" stop-color="#f3d48a"/> <stop offset="48%" stop-color="#b58636"/> <stop offset="100%" stop-color="#5c3e14"/> </linearGradient> <radialGradient id="veFace" cx="42%" cy="32%" r="68%"> <stop offset="0%" stop-color="#e34234"/> <stop offset="58%" stop-color="#a81611"/> <stop offset="100%" stop-color="#5c0806"/> </radialGradient> <linearGradient id="veGloss" x1="0" y1="0" x2="0" y2="1"> <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/> <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/> </linearGradient> <linearGradient id="veArrow" x1="0" y1="0" x2="0" y2="1"> <stop offset="0%" stop-color="#fff8d6"/> <stop offset="55%" stop-color="#ffd55a"/> <stop offset="100%" stop-color="#e09419"/> </linearGradient> </defs> <circle cx="32" cy="32" r="30.5" fill="#1a0e08"/> <circle cx="32" cy="32" r="29" fill="url(#veRim)"/> <circle cx="32" cy="32" r="24.5" fill="#3a0705"/> <circle cx="32" cy="32" r="23" fill="url(#veFace)"/> <ellipse cx="32" cy="20" rx="16.5" ry="9.5" fill="url(#veGloss)"/> <path d="M29 19H19.5C17.8 19 16.5 20.3 16.5 22V42C16.5 43.7 17.8 45 19.5 45H29" fill="none" stroke="#3c0604" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/> <path d="M29 19H19.5C17.8 19 16.5 20.3 16.5 22V42C16.5 43.7 17.8 45 19.5 45H29" fill="none" stroke="url(#veArrow)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/> <path d="M26 32H45.5M38 23.5L47.5 32L38 40.5" fill="none" stroke="#3c0604" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/> <path d="M26 32H45.5M38 23.5L47.5 32L38 40.5" fill="none" stroke="url(#veArrow)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/> </svg></div>
+    <div>
+      <h1>LuckyExport Viewer <span class="card-sub">v1.5.8</span></h1>
+      <div class="sub" id="sourceStatus">Local-first WoW: Forever character dashboard</div>
+    </div>
+  </div>
+  <div class="top-actions">
+    <select id="charSelect" class="char-select hidden" title="Switch character"></select>
+    <button class="btn btn-primary" id="btnOpenFile">Open File</button>
+    <button class="btn" id="btnPaste">Paste Text</button>
+    <a class="btn btn-accent" href="https://www.curseforge.com/members/littleluckypup/projects" target="_blank" rel="noopener noreferrer" style="text-decoration:none;" title="View LittleLuckyPup's other addons on CurseForge">Other Mods &#8599;</a>
+    <button class="btn" id="btnTheme" title="Toggle Dark/Light theme">Light Mode</button>
+    <input type="file" id="fileInput" accept=".lua,.json,.md,.txt" class="hidden">
+  </div>
+</header>
+
+<main class="container">
+  <section id="landingSection" class="dropzone">
+    <h2>Drop your LuckyExport v1.5 file here</h2>
+    <p>Preview everything from WoW: Forever—stats, resistances, gear, equipment sets, Dual Spec, Legacy traits &amp; challenges, camping blueprints, PvP, all-zone exploration, bags, banks, guild bank, mailbox, AH, wardrobe, cross-alt ledger, and macros—100% locally in your browser.</p>
+    <div class="drop-actions">
+      <button class="btn btn-primary" id="btnDropBrowse">Choose LuckyExport.lua / JSON / MD</button>
+      <button class="btn" id="btnDropPaste">Paste Export Text</button>
+    </div>
+    <div>
+      <span class="path-hint mono">_forever_\WTF\Account\&lt;YOUR_ACCOUNT&gt;\SavedVariables\LuckyExport.lua</span>
+    </div>
+    <div class="format-pills">
+      <span class="pill pill-blue">LuckyExport.lua (Full Account + All Alts)</span>
+      <span class="pill pill-purple">Full JSON Export</span>
+      <span class="pill">Markdown / Notepad Export</span>
+      <span class="pill pill-ok">100% Offline &amp; Private</span>
+    </div>
+  </section>
+
+  <section id="dashboardSection" class="hidden">
+    <div id="heroBanner" class="hero"></div>
+
+    <nav class="tabs" id="tabBar">
+      <button class="tab-btn active" data-tab="overview">Overview &amp; Stats</button>
+      <button class="tab-btn" data-tab="gear">Gear &amp; Build</button>
+      <button class="tab-btn" data-tab="quests">Quests, World &amp; PvP</button>
+      <button class="tab-btn" data-tab="inventory">Inventory &amp; Economy</button>
+      <button class="tab-btn" data-tab="professions">Professions, Camp &amp; Wardrobe</button>
+      <button class="tab-btn" data-tab="achievements">Achievements &amp; Legacy</button>
+      <button class="tab-btn" data-tab="ledger">Alt Ledger &amp; UI</button>
+      <button class="tab-btn" data-tab="export">AI Export Builder</button>
+    </nav>
+
+    <div id="tabContent"></div>
+  </section>
+
+  <section id="markdownSection" class="hidden">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h3 class="card-title">Markdown Export Preview</h3>
+          <div class="card-sub" id="mdMeta">Tip: Load LuckyExport.lua or Full JSON for interactive tabs, cross-alt ledger, and character switching.</div>
+        </div>
+        <div class="row-flex">
+          <input type="text" id="mdSearch" class="input" placeholder="Filter lines...">
+          <button class="btn btn-sm" id="btnMdCopy">Copy Raw Markdown</button>
+        </div>
+      </div>
+      <div id="mdRendered" class="md-view"></div>
+    </div>
+  </section>
+
+  <!-- CurseForge Showcase -->
+  <section id="curseforgeMods" class="cf-showcase">
+    <div class="cf-head">
+      <div>
+        <h3>Check out my other mods on CurseForge!</h3>
+        <div class="card-sub">Built by <strong>LittleLuckyPup</strong> for World of Warcraft: Forever, Retail, and Classic</div>
+      </div>
+      <a class="btn btn-primary btn-sm" href="https://www.curseforge.com/members/littleluckypup/projects" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">All Projects on CurseForge &#8599;</a>
+    </div>
+    <div class="cf-grid">
+      <a class="cf-card" href="https://www.curseforge.com/wow/addons/lucky-catch" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="cf-card-top">
+            <span class="cf-card-name">Lucky Catch</span>
+            <span class="pill pill-blue">Forever</span>
+          </div>
+          <div class="cf-card-desc">All-in-one fishing HUD &amp; 5-tab reference guide tracking zone caps, 6-hour catch windows, AH/vendor Gold/hr, container loot, lures, and buffs.</div>
+        </div>
+        <span class="cf-card-link">View on CurseForge &#8599;</span>
+      </a>
+      <a class="cf-card" href="https://www.curseforge.com/wow/addons/lucky-gavel" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="cf-card-top">
+            <span class="cf-card-name">Lucky Gavel</span>
+            <span class="pill pill-purple">Forever</span>
+          </div>
+          <div class="cf-card-desc">Animated gavel sale popups, collapsible mailbox payout countdown bars, and a cross-character AH ledger with a craft profit tracker.</div>
+        </div>
+        <span class="cf-card-link">View on CurseForge &#8599;</span>
+      </a>
+      <a class="cf-card" href="https://www.curseforge.com/wow/addons/ah-tab-resizer" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="cf-card-top">
+            <span class="cf-card-name">AH Tab Resizer</span>
+            <span class="pill">Multi-Flavor</span>
+          </div>
+          <div class="cf-card-desc">Resize and scale all bottom Auction House tabs—including Blizzard and third-party addon tabs—with a live movable resizer window.</div>
+        </div>
+        <span class="cf-card-link">View on CurseForge &#8599;</span>
+      </a>
+      <a class="cf-card" href="https://www.curseforge.com/wow/addons/lucky-portraits" target="_blank" rel="noopener noreferrer">
+        <div>
+          <div class="cf-card-top">
+            <span class="cf-card-name">Lucky Portraits</span>
+            <span class="pill">Multi-Flavor</span>
+          </div>
+          <div class="cf-card-desc">Replace your player portrait with custom images that react to shapeshifts, stances, combat, and disguises with live zoom/pan and profiles.</div>
+        </div>
+        <span class="cf-card-link">View on CurseForge &#8599;</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<div id="pasteModal" class="modal-backdrop">
+  <div class="modal">
+    <h3>Paste LuckyExport Data</h3>
+    <div class="card-sub">Paste raw <code>LuckyExport.lua</code>, <strong>Full JSON</strong>, or <strong>Markdown</strong> output from <code>/le</code>.</div>
+    <textarea id="pasteInput" placeholder="Paste your export here..."></textarea>
+    <div class="row-flex" style="justify-content: flex-end;">
+      <button class="btn" id="btnPasteCancel">Cancel</button>
+      <button class="btn btn-primary" id="btnPasteLoad">Load Preview</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+(() => {
+  "use strict";
+
+  // =========================================================================
+  // 1. PURE-JS LUA SAVEDVARIABLES PARSER
+  // =========================================================================
+  function parseLuaSavedVariables(src) {
+    let i = 0;
+    const len = src.length;
+
+    function skipWSAndComments() {
+      while (i < len) {
+        const ch = src[i];
+        if (ch === " " || ch === "\t" || ch === "\r" || ch === "\n" || ch === "\f") { i++; continue; }
+        if (ch === "-" && src[i + 1] === "-") {
+          i += 2;
+          if (src[i] === "[") {
+            let eq = 0, j = i + 1;
+            while (j < len && src[j] === "=") { eq++; j++; }
+            if (src[j] === "[") {
+              i = j + 1;
+              const closeSeq = "]" + "=".repeat(eq) + "]";
+              const closeIdx = src.indexOf(closeSeq, i);
+              i = closeIdx === -1 ? len : closeIdx + closeSeq.length;
+              continue;
+            }
+          }
+          while (i < len && src[i] !== "\n") i++;
+          continue;
+        }
+        break;
+      }
+    }
+
+    function parseLongString() {
+      let j = i + 1, eq = 0;
+      while (j < len && src[j] === "=") { eq++; j++; }
+      if (src[j] !== "[") return null;
+      i = j + 1;
+      if (src[i] === "\r" && src[i + 1] === "\n") i += 2;
+      else if (src[i] === "\n") i++;
+      const closeSeq = "]" + "=".repeat(eq) + "]";
+      const closeIdx = src.indexOf(closeSeq, i);
+      if (closeIdx === -1) throw new Error("Unterminated Lua long string");
+      const val = src.slice(i, closeIdx);
+      i = closeIdx + closeSeq.length;
+      return val;
+    }
+
+    function parseQuotedString(quote) {
+      i++;
+      let out = "";
+      while (i < len) {
+        const ch = src[i++];
+        if (ch === quote) return out;
+        if (ch === "\\") {
+          if (i >= len) break;
+          const esc = src[i++];
+          if (esc === "n") out += "\n";
+          else if (esc === "r") out += "\r";
+          else if (esc === "t") out += "\t";
+          else if (esc === "b") out += "\b";
+          else if (esc === "f") out += "\f";
+          else if (esc === "a") out += "\x07";
+          else if (esc === "v") out += "\v";
+          else if (esc === "\\" || esc === '"' || esc === "'") out += esc;
+          else if (esc === "\n") out += "\n";
+          else if (esc === "\r") { if (src[i] === "\n") i++; out += "\n"; }
+          else if (esc >= "0" && esc <= "9") {
+            let digits = esc;
+            if (src[i] >= "0" && src[i] <= "9") digits += src[i++];
+            if (src[i] >= "0" && src[i] <= "9") digits += src[i++];
+            out += String.fromCharCode(parseInt(digits, 10));
+          } else if (esc === "x" && i + 2 <= len) {
+            out += String.fromCharCode(parseInt(src.slice(i, i + 2), 16));
+            i += 2;
+          } else { out += esc; }
+        } else { out += ch; }
+      }
+      throw new Error("Unterminated Lua string");
+    }
+
+    function parseNumber() {
+      const slice = src.slice(i);
+      const m = slice.match(/^-?(?:0[xX][0-9a-fA-F]+|\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|\.\d+(?:[eE][+-]?\d+)?)/);
+      if (!m) throw new Error("Invalid Lua number at offset " + i);
+      i += m[0].length;
+      return Number(m[0]);
+    }
+
+    function parseIdentifier() {
+      const start = i;
+      while (i < len && /[A-Za-z0-9_]/.test(src[i])) i++;
+      return src.slice(start, i);
+    }
+
+    function parseTable() {
+      i++;
+      const entries = [];
+      let nextIdx = 1;
+      while (true) {
+        skipWSAndComments();
+        if (i >= len) throw new Error("Unterminated Lua table");
+        if (src[i] === "}") { i++; break; }
+        let key, val;
+        if (src[i] === "[") {
+          const isLong = (src[i + 1] === "[" || src[i + 1] === "=");
+          if (isLong) {
+            const saved = i;
+            const ls = parseLongString();
+            if (ls !== null) { key = nextIdx++; val = ls; entries.push([key, val]); }
+            else { i = saved; }
+          }
+          if (val === undefined) {
+            i++;
+            skipWSAndComments();
+            key = parseValue();
+            skipWSAndComments();
+            if (src[i] !== "]") throw new Error("Expected ']' in table key at offset " + i);
+            i++;
+            skipWSAndComments();
+            if (src[i] !== "=") throw new Error("Expected '=' after table key at offset " + i);
+            i++;
+            skipWSAndComments();
+            val = parseValue();
+            entries.push([key, val]);
+          }
+        } else {
+          const saved = i;
+          let handledNamed = false;
+          if (/[A-Za-z_]/.test(src[i])) {
+            const ident = parseIdentifier();
+            skipWSAndComments();
+            if (src[i] === "=") {
+              i++; skipWSAndComments();
+              key = ident; val = parseValue();
+              entries.push([key, val]);
+              handledNamed = true;
+            } else { i = saved; }
+          }
+          if (!handledNamed) {
+            key = nextIdx++; val = parseValue();
+            entries.push([key, val]);
+          }
+        }
+        skipWSAndComments();
+        if (src[i] === "," || src[i] === ";") i++;
+      }
+      if (entries.length === 0) return {};
+      let isArray = true;
+      const map = new Map();
+      for (const [k, v] of entries) map.set(k, v);
+      for (let idx = 1; idx <= map.size; idx++) {
+        if (!map.has(idx)) { isArray = false; break; }
+      }
+      if (isArray) {
+        const arr = [];
+        for (let idx = 1; idx <= map.size; idx++) arr.push(map.get(idx));
+        return arr;
+      }
+      const obj = {};
+      for (const [k, v] of entries) obj[String(k)] = v;
+      return obj;
+    }
+
+    function parseValue() {
+      skipWSAndComments();
+      if (i >= len) throw new Error("Unexpected end of Lua input");
+      const ch = src[i];
+      if (ch === "{") return parseTable();
+      if (ch === '"' || ch === "'") return parseQuotedString(ch);
+      if (ch === "[" && (src[i + 1] === "[" || src[i + 1] === "=")) {
+        const ls = parseLongString();
+        if (ls !== null) return ls;
+      }
+      if (ch === "-" || (ch >= "0" && ch <= "9") || (ch === "." && src[i + 1] >= "0" && src[i + 1] <= "9")) {
+        return parseNumber();
+      }
+      if (/[A-Za-z_]/.test(ch)) {
+        const kw = parseIdentifier();
+        if (kw === "true") return true;
+        if (kw === "false") return false;
+        if (kw === "nil") return null;
+        return kw;
+      }
+      throw new Error("Unexpected Lua token '" + ch + "' at offset " + i);
+    }
+
+    const root = {};
+    while (i < len) {
+      skipWSAndComments();
+      if (i >= len) break;
+      const name = parseIdentifier();
+      if (!name) break;
+      skipWSAndComments();
+      if (src[i] === "=") { i++; skipWSAndComments(); root[name] = parseValue(); }
+      else break;
+      skipWSAndComments();
+      if (src[i] === ";") i++;
+    }
+    return root;
+  }
+
+  // =========================================================================
+  // 2. CONSTANTS, HELPERS & NORMALIZATION
+  // =========================================================================
+  const SECTIONS = [
+    { key: "overview",        label: "Overview" },
+    { key: "stats",           label: "Stats & Res" },
+    { key: "buffs",           label: "Active Buffs" },
+    { key: "gear",            label: "Gear & Stats" },
+    { key: "equipmentSets",   label: "Equip Sets" },
+    { key: "talents",         label: "Talents/Dual" },
+    { key: "legacyTraits",    label: "Legacy Traits" },
+    { key: "riding",          label: "Riding Skill" },
+    { key: "pvp",             label: "PvP & Honor" },
+    { key: "flightPaths",     label: "Flight Paths" },
+    { key: "professions",     label: "Professions" },
+    { key: "recipes",         label: "Recipes" },
+    { key: "camping",         label: "Camping BPs" },
+    { key: "cooldowns",       label: "Cooldowns" },
+    { key: "spells",          label: "Utility Spells" },
+    { key: "lockouts",        label: "Lockouts" },
+    { key: "activeQuests",    label: "Active Quests" },
+    { key: "exploration",     label: "All Zones" },
+    { key: "bags",            label: "Bags & Value" },
+    { key: "bank",            label: "Cached Bank" },
+    { key: "guildBank",       label: "Guild Bank" },
+    { key: "mailbox",         label: "Mailbox" },
+    { key: "auctions",        label: "Auctions" },
+    { key: "reputations",     label: "Reputations" },
+    { key: "currencies",      label: "Currencies" },
+    { key: "collections",     label: "Collections" },
+    { key: "wardrobe",        label: "Wardrobe" },
+    { key: "titles",          label: "Titles" },
+    { key: "achievements",    label: "Achievements" },
+    { key: "alts",            label: "Alt Summary" },
+    { key: "altLedger",       label: "Alt Ledger" },
+    { key: "interfaceInfo",   label: "UI & Addons" },
+    { key: "completedQuests", label: "Completed IDs" },
+  ];
+
+  const QUALITY_LABELS = {
+    0: "Poor", 1: "Common", 2: "Uncommon", 3: "Rare",
+    4: "Epic", 5: "Legendary", 6: "Artifact", 7: "Heirloom",
+  };
+
+  function formatFullName(obj, fallback) {
+    if (!obj) return fallback || "Unknown";
+    let name = obj.name || "";
+    if (obj.firstName && obj.lastName && !String(name).includes(obj.lastName)) {
+      name = `${obj.firstName} ${obj.lastName}`;
+    }
+    return name || fallback || "Unknown";
+  }
+
+  function cleanSpecName(spec, className) {
+    if (typeof spec !== "string") return null;
+    const s = spec.trim();
+    if (!s) return null;
+    const sl = s.toLowerCase();
+    if (sl === "initial" || sl === "none") return null;
+    if (typeof className === "string" && className.trim() && sl === className.trim().toLowerCase()) return null;
+    return s;
+  }
+
+  function isInternalFlightNode(name) {
+    return !name || /^zzold/i.test(String(name).trim());
+  }
+
+  function asArray(val) {
+    if (!val) return [];
+    if (Array.isArray(val)) return val;
+    if (typeof val === "object") {
+      const keys = Object.keys(val);
+      if (keys.length === 0) return [];
+      if (keys.every(k => /^\d+$/.test(k))) {
+        return keys.sort((a, b) => Number(a) - Number(b)).map(k => val[k]);
+      }
+    }
+    return [];
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function formatMoney(copper) {
+    copper = Math.floor(Number(copper) || 0);
+    const g = Math.floor(copper / 10000);
+    const s = Math.floor((copper % 10000) / 100);
+    const c = copper % 100;
+    if (g > 0) return `${g.toLocaleString()}g ${s}s ${c}c`;
+    if (s > 0) return `${s}s ${c}c`;
+    return `${c}c`;
+  }
+
+  function formatDuration(sec) {
+    sec = Math.max(0, Math.floor(Number(sec) || 0));
+    const d = Math.floor(sec / 86400);
+    const h = Math.floor((sec % 86400) / 3600);
+    const m = Math.floor((sec % 3600) / 60);
+    if (d > 0) return `${d}d ${h}h ${m}m`;
+    if (h > 0) return `${h}h ${m}m`;
+    return `${m}m`;
+  }
+
+  function parseDurationSeconds(str) {
+    if (typeof str !== "string" || !str.trim()) return 0;
+    const d = Number((str.match(/(\d+)d/) || [])[1]) || 0;
+    const h = Number((str.match(/(\d+)h/) || [])[1]) || 0;
+    const m = Number((str.match(/(\d+)m/) || [])[1]) || 0;
+    return (d * 86400) + (h * 3600) + (m * 60);
+  }
+
+  function formatTimestamp(ts) {
+    if (!ts) return "";
+    if (typeof ts === "string") return ts;
+    const d = new Date(Number(ts) * 1000);
+    if (isNaN(d.getTime())) return String(ts);
+    return d.toLocaleString(undefined, { year: "numeric", month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" });
+  }
+
+  function buildCrossAltLedgerFromDB(allCharsMap) {
+    const materialsMap = {};
+    const boeGear = [];
+    let charCount = 0;
+
+    function scanSource(charName, locLabel, items) {
+      for (const it of asArray(items)) {
+        if (!it || !it.name) continue;
+        const cat = String(it.category || "").toLowerCase();
+        if (cat.includes("trade") || cat.includes("reagent") || cat.includes("gem") || cat.includes("herb") || cat.includes("recipe")) {
+          if (!materialsMap[it.name]) materialsMap[it.name] = { name: it.name, itemID: it.itemID, total: 0, holders: {} };
+          const cnt = Number(it.count) || 1;
+          materialsMap[it.name].total += cnt;
+          const hk = `${charName} (${locLabel})`;
+          materialsMap[it.name].holders[hk] = (materialsMap[it.name].holders[hk] || 0) + cnt;
+        }
+        if (it.bind === "BoE" && (it.quality || 1) >= 2) {
+          boeGear.push({ name: it.name, count: it.count || 1, quality: it.quality, itemLevel: it.itemLevel, owner: charName, location: locLabel });
+        }
+      }
+    }
+
+    for (const [cKey, cVal] of Object.entries(allCharsMap || {})) {
+      charCount++;
+      const cName = cVal.summary?.name || cVal.lastSnapshot?.overview?.name || cKey;
+      const bags = cVal.bags || cVal.lastSnapshot?.bags;
+      const bankP = cVal.bank || cVal.lastSnapshot?.bank?.personal;
+      const mail = cVal.mailbox || cVal.lastSnapshot?.mailbox;
+      if (bags?.items) scanSource(cName, "Bags", bags.items);
+      if (bankP?.items) scanSource(cName, "Bank", bankP.items);
+      if (mail?.items) scanSource(cName, "Mail", mail.items);
+    }
+
+    const materials = Object.values(materialsMap).map(m => ({
+      name: m.name,
+      itemID: m.itemID,
+      total: m.total,
+      holders: Object.entries(m.holders).sort((a, b) => a[0].localeCompare(b[0])).map(([location, count]) => ({ location, count })),
+    })).sort((a, b) => (b.total - a.total) || a.name.localeCompare(b.name));
+
+    boeGear.sort((a, b) => ((b.quality || 0) - (a.quality || 0)) || a.name.localeCompare(b.name));
+    return { characterCount: charCount, materialsCount: materials.length, materials, boeGear };
+  }
+
+  function normalizeCharFromDB(key, charData, allCharsMap, accountData) {
+    const base = charData.lastSnapshot ? JSON.parse(JSON.stringify(charData.lastSnapshot)) : {
+      addon: "LuckyExport", version: "1.5.8", game: "WoW: Forever",
+    };
+
+    if (base.overview) {
+      base.overview.name = formatFullName(base.overview, key);
+      base.overview.spec = cleanSpecName(base.overview.spec, base.overview.class);
+      const bestGold = Number(base.overview.goldCopper) || Number(charData.summary?.goldCopper) || Number(charData.cachedMoney) || 0;
+      if (bestGold > 0 && !(Number(base.overview.goldCopper) > 0)) {
+        base.overview.goldCopper = bestGold;
+        base.overview.gold = formatMoney(bestGold);
+      }
+    }
+    if (!base.overview && charData.summary) {
+      const s = charData.summary;
+      const bestGold = Number(s.goldCopper) || Number(charData.cachedMoney) || 0;
+      base.overview = {
+        name: formatFullName(s, key),
+        firstName: s.firstName || null,
+        lastName: s.lastName || null,
+        realm: s.realm || "",
+        level: s.level || 0,
+        race: s.race || "",
+        class: s.class || "",
+        spec: cleanSpecName(s.spec, s.class),
+        faction: s.faction || "",
+        zone: s.zone || "",
+        subZone: "",
+        hearthstone: "",
+        goldCopper: bestGold,
+        gold: formatMoney(bestGold),
+        exportedAt: formatTimestamp(s.updatedAt),
+      };
+    }
+
+    if (base.overview && charData.played && !base.overview.playedTotal) {
+      base.overview.playedTotal = formatDuration(charData.played.total);
+      base.overview.playedLevel = formatDuration(charData.played.level);
+    }
+
+    if (!base.bags && charData.bags) base.bags = charData.bags;
+    if (!base.bank && (charData.bank || charData.warbandBank)) {
+      base.bank = { personal: charData.bank || null, warband: charData.warbandBank || null };
+    }
+    if (!base.guildBank && charData.guildBank) base.guildBank = charData.guildBank;
+    if (!base.mailbox && charData.mailbox) base.mailbox = charData.mailbox;
+    if (!base.auctions && charData.auctions) base.auctions = charData.auctions;
+
+    if (!base.flightPaths && charData.flightPaths && charData.flightPaths.continents) {
+      const conts = [];
+      let totalCount = 0;
+      for (const [cName, nodeObj] of Object.entries(charData.flightPaths.continents)) {
+        const nodes = Object.keys(nodeObj || {}).filter(k => nodeObj[k] && !isInternalFlightNode(k)).sort();
+        if (nodes.length) {
+          totalCount += nodes.length;
+          conts.push({ name: cName, count: nodes.length, updatedAt: formatTimestamp(charData.flightPaths.continentUpdatedAt?.[cName]), nodes });
+        }
+      }
+      conts.sort((a, b) => a.name.localeCompare(b.name));
+      base.flightPaths = { totalCount, updatedAt: charData.flightPaths.updatedAt, continents: conts };
+    } else if (base.flightPaths && base.flightPaths.continents) {
+      let totalCount = 0;
+      base.flightPaths.continents = asArray(base.flightPaths.continents).map(c => {
+        const cleanNodes = asArray(c.nodes).filter(n => !isInternalFlightNode(n));
+        totalCount += cleanNodes.length;
+        return { ...c, count: cleanNodes.length, nodes: cleanNodes };
+      }).filter(c => c.nodes.length > 0);
+      base.flightPaths.totalCount = totalCount;
+    }
+
+    if (!base.skills && charData.summary && charData.summary.professions) {
+      const profs = asArray(charData.summary.professions).map(p => {
+        const cached = charData.recipes && charData.recipes[p.name];
+        return {
+          name: p.name, rank: p.rank || 0, maxRank: p.maxRank || 0,
+          recipeCount: cached ? asArray(cached.recipes).length : undefined,
+          unlearnedCount: cached ? cached.unlearnedCount : undefined,
+          recipesUpdatedAt: cached ? formatTimestamp(cached.updatedAt) : undefined,
+          recipes: cached ? asArray(cached.recipes) : undefined,
+        };
+      });
+      base.skills = { professions: profs, specializations: [], otherSkills: [] };
+    }
+
+    if (allCharsMap) {
+      const roster = [];
+      let totalCopper = 0;
+      let totalPlayedSeconds = 0;
+      for (const [cKey, cVal] of Object.entries(allCharsMap)) {
+        const s = cVal.summary || (cVal.lastSnapshot && cVal.lastSnapshot.overview);
+        if (!s) continue;
+        const ovRef = cVal.lastSnapshot && cVal.lastSnapshot.overview;
+        const gc = Number(s.goldCopper) || Number(cVal.cachedMoney) || Number(ovRef?.goldCopper) || 0;
+        totalCopper += gc;
+        const playedSec = Number(cVal.played?.total)
+          || Number(s.playedTotalSeconds)
+          || Number(ovRef?.playedTotalSeconds)
+          || parseDurationSeconds(s.playedTotal || ovRef?.playedTotal)
+          || 0;
+        if (playedSec > 0) totalPlayedSeconds += playedSec;
+        const profs = asArray(s.professions || (cVal.lastSnapshot?.skills?.professions));
+        roster.push({
+          key: cKey,
+          name: formatFullName(s, cKey),
+          firstName: s.firstName || null,
+          lastName: s.lastName || null,
+          realm: s.realm || "",
+          level: s.level || 0,
+          race: s.race || "",
+          class: s.class || "",
+          spec: cleanSpecName(s.spec || cVal.lastSnapshot?.talents?.spec, s.class),
+          faction: s.faction || "",
+          zone: s.zone || "",
+          goldCopper: gc,
+          gold: formatMoney(gc),
+          playedTotalSeconds: playedSec > 0 ? playedSec : null,
+          playedTotal: playedSec > 0 ? formatDuration(playedSec) : null,
+          professions: profs,
+          updatedAt: formatTimestamp(s.updatedAt || s.exportedAt),
+          isCurrent: cKey === key,
+          hasFullSnapshot: Boolean(cVal.lastSnapshot),
+        });
+      }
+      roster.sort((a, b) => (a.realm || "").localeCompare(b.realm || "") || (b.level - a.level) || a.name.localeCompare(b.name));
+      base.alts = {
+        count: roster.length,
+        totalGoldCopper: totalCopper,
+        totalGold: formatMoney(totalCopper),
+        totalPlayedSeconds,
+        totalPlayed: totalPlayedSeconds > 0 ? formatDuration(totalPlayedSeconds) : null,
+        characters: roster,
+      };
+      base.altLedger = buildCrossAltLedgerFromDB(allCharsMap);
+    }
+
+    if (accountData) {
+      for (const collKey of ["mounts", "pets", "toys"]) {
+        if (accountData[collKey] && asArray(accountData[collKey].items).length) {
+          base.collections = base.collections || { mounts: [], pets: [], toys: [] };
+          if (!asArray(base.collections[collKey]).length) {
+            base.collections[collKey] = asArray(accountData[collKey].items);
+          }
+        }
+      }
+      if (accountData.wardrobe && accountData.wardrobe.data) {
+        const curW = base.wardrobe;
+        const hasCurW = curW && ((curW.totalAppearances || 0) > 0 || (curW.completedSets || 0) > 0 || (curW.illusionsCollected || 0) > 0);
+        if (!hasCurW) {
+          base.wardrobe = accountData.wardrobe.data;
+        }
+      }
+    }
+
+    return base;
+  }
+
+  // =========================================================================
+  // 3. MARKDOWN GENERATOR (FOR AI EXPORT BUILDER TAB)
+  // =========================================================================
+  function buildMarkdown(snap, include) {
+    const out = [];
+    const add = (l = "") => out.push(l);
+
+    function appendItems(items) {
+      const byCat = {}, order = [];
+      for (const it of asArray(items)) {
+        const cat = it.category || "Other";
+        if (!byCat[cat]) { byCat[cat] = []; order.push(cat); }
+        let lbl = (it.count && it.count > 1) ? `${it.name} x${it.count}` : it.name;
+        if (it.bind === "BoE" && (it.quality || 1) >= 2) lbl += " [BoE]";
+        byCat[cat].push(lbl);
+      }
+      for (const cat of order) add(`- **${cat}:** ${byCat[cat].join(", ")}`);
+    }
+
+    const ov = snap.overview;
+    if (include.overview && ov) {
+      const tagBits = [];
+      if (ov.realm) tagBits.push(ov.realm);
+      if (ov.ruleset) tagBits.push(ov.ruleset);
+      const fullDisp = formatFullName(ov, "Unknown");
+      add(`# WoW: Forever Character: ${fullDisp}${tagBits.length ? " (" + tagBits.join(" - ") + ")" : ""}`);
+      if (ov.firstName && ov.lastName) add(`- **Name:** ${fullDisp} (First: ${ov.firstName} | Last: ${ov.lastName})`);
+      const spec = cleanSpecName(ov.spec || snap.talents?.spec, ov.class);
+      add(`- **Class/Race:** Lv ${ov.level} ${ov.race}${spec ? " " + spec : ""} ${ov.class} (${ov.faction})`);
+      if (ov.guild) add(`- **Guild:** <${ov.guild}> (${ov.guildRank || "Member"})`);
+      const loc = ov.subZone ? `${ov.zone} - ${ov.subZone}` : (ov.zone || "Unknown");
+      add(`- **Location:** ${loc} | **Hearthstone:** ${ov.hearthstone || "Unknown"}`);
+      add(`- **Gold:** ${ov.gold || formatMoney(ov.goldCopper)}`);
+      if (ov.xpMax > 0) {
+        const pct = Math.floor((ov.xp / ov.xpMax) * 100);
+        const rested = ov.restedXP > 0 ? ` (Rested: ${ov.restedXP})` : "";
+        add(`- **XP:** ${ov.xp} / ${ov.xpMax} (${pct}%)${rested}`);
+      }
+      if (ov.equippedItemLevel) add(`- **Item Level:** ${ov.equippedItemLevel} equipped`);
+      if (ov.playedTotal) add(`- **/played:** ${ov.playedTotal} total (${ov.playedLevel || "?"} at this level)`);
+      if (snap.completedQuests) add(`- **Completed Quests:** ${snap.completedQuests.count || 0} total`);
+      if (ov.exportedAt) add(`- **Exported:** ${ov.exportedAt}`);
+      add("");
+    }
+
+    if (include.stats && snap.stats) {
+      const st = snap.stats;
+      add("## Combat Stats & Resistances");
+      add(`- **Vitals:** ${st.health} HP | ${st.power} ${st.powerType} | ${st.armor} Armor`);
+      const prim = [`Str ${st.strength}`, `Agi ${st.agility}`, `Sta ${st.stamina}`, `Int ${st.intellect}`];
+      if (st.spirit) prim.push(`Spi ${st.spirit}`);
+      add(`- **Attributes:** ${prim.join(" | ")}`);
+      const off = [];
+      if (st.attackPower > 0) off.push(`AP ${st.attackPower}`);
+      if (st.rangedAttackPower) off.push(`Ranged AP ${st.rangedAttackPower}`);
+      if (st.spellPower > 0) off.push(`Spell Power ${st.spellPower}`);
+      if (st.healingPower) off.push(`Healing ${st.healingPower}`);
+      off.push(`Crit ${(st.meleeCrit || 0).toFixed(1)}% (Spell ${(st.spellCrit || 0).toFixed(1)}%)`);
+      if (st.hit) off.push(`Hit ${st.hit}%`);
+      if (st.haste) off.push(`Haste ${st.haste}%`);
+      if (st.mastery) off.push(`Mastery ${st.mastery}%`);
+      if (st.versatility) off.push(`Vers ${st.versatility}%`);
+      add(`- **Offense & Healing:** ${off.join(" | ")}`);
+      const def = [];
+      if (st.dodge) def.push(`Dodge ${st.dodge}%`);
+      if (st.parry) def.push(`Parry ${st.parry}%`);
+      if (st.block) def.push(`Block ${st.block}%`);
+      if (def.length) add(`- **Defense:** ${def.join(" | ")}`);
+      if (st.resistances) {
+        const r = st.resistances;
+        if ((r.arcane || 0) + (r.fire || 0) + (r.frost || 0) + (r.nature || 0) + (r.shadow || 0) > 0) {
+          add(`- **Resistances:** Arcane ${r.arcane || 0} | Fire ${r.fire || 0} | Frost ${r.frost || 0} | Nature ${r.nature || 0} | Shadow ${r.shadow || 0}`);
+        }
+      }
+      add("");
+    }
+
+    if (include.buffs && asArray(snap.buffs).length) {
+      add(`## Active Buffs (${asArray(snap.buffs).length})`);
+      add("- " + asArray(snap.buffs).map(b => `${b.name}${b.stacks ? " x" + b.stacks : ""}${b.remaining ? " (" + b.remaining + ")" : ""}`).join(" | "));
+      add("");
+    }
+
+    if (include.gear && asArray(snap.gear).length) {
+      add("## Equipped Gear");
+      const emptyC = [], emptyCos = [];
+      for (const it of asArray(snap.gear)) {
+        if (it.empty) {
+          if (!it.coveredByTwoHand) (it.isCosmetic ? emptyCos : emptyC).push(it.slot);
+        } else {
+          const qName = it.qualityName || QUALITY_LABELS[it.quality];
+          const qTag = (qName && (it.quality || 1) >= 2) ? `[${qName}] ` : "";
+          const ex = [];
+          if (it.itemLevel) ex.push(`iLvl ${it.itemLevel}`);
+          const stats = asArray(it.stats);
+          if (stats.length) ex.push(stats.join(", "));
+          if (it.enchant) ex.push(`Enchant: ${it.enchant}`);
+          const gems = asArray(it.gems);
+          if (gems.length) ex.push(`Gems: ${gems.join(", ")}`);
+          add(`- ${it.slot}: ${qTag}${it.name}${ex.length ? " (" + ex.join(" | ") + ")" : ""}`);
+        }
+      }
+      if (emptyC.length) add(`- **Empty Gear Slots:** ${emptyC.join(", ")}`);
+      if (emptyCos.length) add(`- **Empty Cosmetic Slots:** ${emptyCos.join(", ")}`);
+      add("");
+    }
+
+    if (include.equipmentSets && asArray(snap.equipmentSets).length) {
+      add(`## Saved Equipment Sets (${asArray(snap.equipmentSets).length})`);
+      for (const eq of asArray(snap.equipmentSets)) {
+        add(`- **${eq.name}**${eq.isEquipped ? " [EQUIPPED]" : ""} (${eq.numItems || 0} items${eq.numLost > 0 ? " | " + eq.numLost + " missing" : ""})`);
+      }
+      add("");
+    }
+
+    if (include.talents && snap.talents) {
+      const tList = asArray(snap.talents.talents);
+      const tSpec = cleanSpecName(snap.talents.spec, snap.overview?.class);
+      if (tSpec || tList.length || snap.talents.pointsUnspent > 0) {
+        add("## Talents & Spec");
+        if (tSpec) add(`- **Specialization:** ${tSpec}`);
+        add(`- **Points:** ${snap.talents.pointsSpent || 0} spent | ${snap.talents.pointsUnspent || 0} unspent${snap.talents.dualSpecUnlocked ? " | Dual Spec: Unlocked" : ""}`);
+        if (tList.length) add(`- **Selected:** ${tList.map(t => t.maxRank > 1 ? `${t.name} (${t.rank}/${t.maxRank})` : t.name).join(", ")}`);
+        for (const lo of asArray(snap.talents.savedLoadouts)) {
+          add(`- **Saved Loadout — ${lo.name} (${lo.pointsSpent || 0} pts):** ${asArray(lo.talents).map(t => t.maxRank > 1 ? `${t.name} (${t.rank}/${t.maxRank})` : t.name).join(", ") || "Empty"}`);
+        }
+        add("");
+      }
+    }
+
+    if (include.legacyTraits && snap.legacyTraits) {
+      const lt = snap.legacyTraits;
+      add("## WoW: Forever Legacy Traits");
+      if (!asArray(lt.traits).length && !asArray(lt.trees).length) add("- None active");
+      else {
+        add(`- **Legacy Points:** ${lt.pointsSpent || 0} spent | ${lt.pointsUnspent || 0} unspent`);
+        add(`- **Active Traits:** ${asArray(lt.traits).map(x => x.maxRank > 1 ? `${x.name} (${x.rank}/${x.maxRank})` : x.name).join(", ")}`);
+      }
+      add("");
+    }
+
+    if (include.riding && snap.riding) {
+      const rd = snap.riding;
+      add("## Riding & Travel");
+      add(`- **Riding Tier:** ${rd.tier || "None"}${rd.speedPercent ? ` (+${rd.speedPercent}%)` : ""}`);
+      if (asArray(rd.racialSkills).length) add(`- **Racial Riding:** ${asArray(rd.racialSkills).join(", ")}`);
+      if (asArray(rd.travelBonuses).length) add(`- **Class Travel Spells:** ${asArray(rd.travelBonuses).join(", ")}`);
+      add("");
+    }
+
+    if (include.pvp && snap.pvp) {
+      const p = snap.pvp;
+      add("## PvP & Honor");
+      add(`- **Rank:** ${p.rankName || "Unranked"}${p.rank > 0 ? ` (Rank ${p.rank} — ${p.rankProgressPercent || 0}%)` : ""} | **Lifetime HKs:** ${p.lifetimeHK || 0}`);
+      if ((p.thisWeekHK || 0) > 0 || (p.thisWeekHonor || 0) > 0) add(`- **This Week:** ${p.thisWeekHK || 0} HKs (${p.thisWeekHonor || 0} Honor)`);
+      add("");
+    }
+
+    if (include.flightPaths && snap.flightPaths) {
+      const conts = asArray(snap.flightPaths.continents);
+      add(`## Unlocked Flight Paths (${snap.flightPaths.totalCount || 0} known)`);
+      for (const c of conts) add(`- **${c.name} (${c.count}):** ${asArray(c.nodes).filter(n => !isInternalFlightNode(n)).join(" | ")}`);
+      add("");
+    }
+
+    if (include.professions && snap.skills) {
+      add("## Professions & Skills");
+      if (asArray(snap.skills.specializations).length) add(`- **Specializations:** ${asArray(snap.skills.specializations).join(", ")}`);
+      for (const p of asArray(snap.skills.professions)) {
+        add(`- **${p.name}:** ${p.rank} / ${p.maxRank}`);
+        if (include.recipes && asArray(p.recipes).length) {
+          add(`  - *Known Recipes (${asArray(p.recipes).length}):* ${asArray(p.recipes).map(r => r.name).join(", ")}`);
+        }
+      }
+      if (asArray(snap.skills.otherSkills).length) {
+        add(`- **Other Skills:** ${asArray(snap.skills.otherSkills).map(s => `${s.name} ${s.rank}/${s.maxRank}`).join(", ")}`);
+      }
+      add("");
+    }
+
+    if (include.camping && snap.camping) {
+      add("## Campsite Blueprints");
+      if (snap.camping.needsCache) {
+        add("- *(Open your profession windows once in-game so LuckyExport can scan learned vs. missing campsite blueprints)*");
+      } else {
+        add(`- **Learned (${asArray(snap.camping.learned).length}):** ${asArray(snap.camping.learned).map(b => `${b.name} (${b.prof})`).join(", ") || "None"}`);
+        if (asArray(snap.camping.missingForMyProfs).length) {
+          add(`- **Notable Missing (${asArray(snap.camping.missingForMyProfs).length}):** ${asArray(snap.camping.missingForMyProfs).map(b => `${b.name} (${b.prof})`).join(", ")}`);
+        }
+        if (asArray(snap.camping.uncachedProfs).length) {
+          add(`- *Open to scan:* ${asArray(snap.camping.uncachedProfs).join(", ")}`);
+        }
+      }
+      add("");
+    }
+
+    if (include.cooldowns && asArray(snap.cooldowns).length) {
+      add("## Active Cooldowns");
+      add("- " + asArray(snap.cooldowns).map(c => `${c.name} (${c.remaining})`).join(" | "));
+      add("");
+    }
+
+    if (include.spells && asArray(snap.utilitySpells).length) {
+      add("## Utility & Class Spells");
+      add("- " + asArray(snap.utilitySpells).join(", "));
+      add("");
+    }
+
+    if (include.lockouts && snap.lockouts) {
+      const los = asArray(snap.lockouts);
+      add("## Instance Lockouts");
+      if (!los.length) add("- None active");
+      for (const lo of los) add(`- ${lo.name}${lo.difficulty ? " (" + lo.difficulty + ")" : ""} — ${lo.progress || 0}/${lo.totalBosses || 0} bosses — resets in ${lo.resetIn}`);
+      add("");
+    }
+
+    if (include.activeQuests && snap.activeQuests) {
+      const qs = asArray(snap.activeQuests);
+      add(`## Active Quests (${qs.length})`);
+      let lastZ = null;
+      for (const q of qs) {
+        if (q.zone !== lastZ) { add(`### ${q.zone}`); lastZ = q.zone; }
+        add(`- [Lv ${q.level}] ${q.title} (#${q.questID})${q.isComplete ? " [READY TO TURN IN]" : ""}`);
+        if (!q.isComplete && asArray(q.objectives).length) add("  - " + asArray(q.objectives).map(o => `${o.finished ? "[x]" : "[ ]"} ${o.text}`).join(" | "));
+      }
+      add("");
+    }
+
+    if (include.reputations && asArray(snap.reputations).length) {
+      add("## Reputations");
+      for (const r of asArray(snap.reputations)) {
+        if (r.reaction !== 4 || (r.progress || 0) !== 0) {
+          add(r.standing === "Exalted" ? `- ${r.name}: Exalted` : `- ${r.name}: ${r.standing} (${r.progress} / ${r.max})`);
+        }
+      }
+      add("");
+    }
+
+    if (include.currencies && asArray(snap.currencies).length) {
+      add("## Currencies");
+      add("- " + asArray(snap.currencies).map(c => `${c.name}: ${c.quantity}`).join(" | "));
+      add("");
+    }
+
+    if (include.bags && snap.bags) {
+      add(`## Bags (${snap.bags.usedSlots || 0}/${snap.bags.totalSlots || 0} slots used)`);
+      if (snap.bags.vendorValueCopper > 0) add(`- **Estimated Value:** Vendor ${snap.bags.vendorValue || formatMoney(snap.bags.vendorValueCopper)}${snap.bags.ahValue ? " | Auctionator Est: " + snap.bags.ahValue : ""}`);
+      const eb = asArray(snap.bags.equippedBags);
+      if (eb.length) add(`- **Equipped Bags:** ${eb.map(b => b.slots > 0 ? `${b.name} (${b.slots})` : "Empty (0)").join(" | ")}`);
+      appendItems(snap.bags.items);
+      add("");
+    }
+
+    if (include.bank && snap.bank) {
+      if (snap.bank.personal) {
+        add(`## Personal Bank (${snap.bank.personal.usedSlots || 0}/${snap.bank.personal.totalSlots || 0} slots used)`);
+        appendItems(snap.bank.personal.items);
+        add("");
+      }
+      if (snap.bank.warband) {
+        add(`## Warband Bank (${snap.bank.warband.usedSlots || 0}/${snap.bank.warband.totalSlots || 0} slots used)`);
+        appendItems(snap.bank.warband.items);
+        add("");
+      }
+    }
+
+    if (include.guildBank && snap.guildBank) {
+      const gb = snap.guildBank;
+      add(`## Guild Bank: <${gb.guild || "Guild"}> (${gb.usedSlots || 0}/${gb.totalSlots || 0} slots | Gold: ${gb.money || "0c"})`);
+      appendItems(gb.items);
+      add("");
+    }
+
+    if (include.mailbox && snap.mailbox) {
+      const mb = snap.mailbox;
+      add(`## Mailbox (${mb.mailCount || 0} mails)`);
+      if (mb.moneyCopper > 0) add(`- **Attached Gold:** ${mb.money || formatMoney(mb.moneyCopper)}`);
+      appendItems(mb.items);
+      add("");
+    }
+
+    if (include.auctions && snap.auctions) {
+      const ah = snap.auctions;
+      add(`## Auction House Listings (${ah.activeCount || 0} active)`);
+      if (ah.activeCount > 0) add(`- **Active Value:** ${ah.totalBuyout || formatMoney(ah.totalBuyoutCopper)}`);
+      if (ah.soldCount > 0) add(`- **Sold (Pending Mail):** ${ah.totalSold || formatMoney(ah.totalSoldCopper)}`);
+      for (const l of asArray(ah.listings)) add(`- [${l.status}] ${l.name} x${l.quantity} (${l.totalValue || formatMoney(l.totalValueCopper)})`);
+      add("");
+    }
+
+    if (include.collections && snap.collections) {
+      const c = snap.collections;
+      add("## Collections");
+      add(`- **Mounts (${asArray(c.mounts).length}):** ${asArray(c.mounts).join(", ") || "None"}`);
+      add(`- **Pets (${asArray(c.pets).length}):** ${asArray(c.pets).join(", ") || "None"}`);
+      if (asArray(c.toys).length) add(`- **Toys (${asArray(c.toys).length}):** ${asArray(c.toys).join(", ")}`);
+      add("");
+    }
+
+    if (include.wardrobe && snap.wardrobe && ((snap.wardrobe.totalAppearances || 0) > 0 || (snap.wardrobe.completedSets || 0) > 0)) {
+      add(`## Wardrobe / Transmog (${snap.wardrobe.totalAppearances || 0} appearances | ${snap.wardrobe.completedSets || 0}/${snap.wardrobe.totalSets || 0} sets)`);
+      const cats = asArray(snap.wardrobe.categories).filter(c => c.collected > 0).map(c => `${c.name} ${c.collected}/${c.total}`);
+      if (cats.length) add("- " + cats.join(" | "));
+      add("");
+    }
+
+    if (include.titles && snap.titles) {
+      add(`## Earned Titles (${snap.titles.count || asArray(snap.titles.earned).length})`);
+      if (snap.titles.active) add(`- **Active:** ${snap.titles.active}`);
+      if (asArray(snap.titles.earned).length) add(`- **Unlocked:** ${asArray(snap.titles.earned).join(", ")}`);
+      add("");
+    }
+
+    if (include.exploration && snap.exploration && snap.exploration.totalZones > 0) {
+      add(`## World Exploration (${snap.exploration.completedCount || 0}/${snap.exploration.totalZones} zones)`);
+      if (asArray(snap.exploration.completedZones).length) add(`- **Completed Zones:** ${asArray(snap.exploration.completedZones).join(", ")}`);
+      add("");
+    }
+
+    if (include.achievements && snap.achievements) {
+      const a = snap.achievements;
+      add(`## Achievements & Legacy Challenges (${a.completedCount || 0}/${a.totalCount || 0} completed)`);
+      if (a.legacyChallenges?.totalCount > 0) add(`- **Legacy Challenges:** ${a.legacyChallenges.completedCount || 0}/${a.legacyChallenges.totalCount}`);
+      for (const n of asArray(a.nearComplete)) {
+        add(`- ${n.tracked ? "[Tracked] " : ""}**${n.name}** — ${n.progress} (${n.percent}%)${asArray(n.missing).length ? " | Missing: " + asArray(n.missing).join(", ") : ""}`);
+      }
+      add("");
+    }
+
+    if (include.alts && snap.alts && asArray(snap.alts.characters).length) {
+      const tpPart = snap.alts.totalPlayed ? ` | Total /played: ${snap.alts.totalPlayed}` : "";
+      add(`## Account Roster (${snap.alts.count} ${snap.alts.count === 1 ? "character" : "characters"} | Total Gold: ${snap.alts.totalGold}${tpPart})`);
+      for (const ch of asArray(snap.alts.characters)) {
+        const profs = asArray(ch.professions).map(p => `${p.name} ${p.rank}/${p.maxRank}`).join(", ");
+        const pStr = ch.playedTotal ? ` | /played: ${ch.playedTotal}` : "";
+        const cSpec = cleanSpecName(ch.spec, ch.class);
+        add(`- **${ch.name}**${ch.realm ? " (" + ch.realm + ")" : ""} — Lv ${ch.level} ${ch.race}${cSpec ? " " + cSpec : ""} ${ch.class} | ${ch.gold} | ${ch.zone}${profs ? " | " + profs : ""}${pStr}`);
+      }
+      add("");
+    }
+
+    if (include.altLedger && snap.altLedger && snap.altLedger.characterCount > 1) {
+      add(`## Cross-Alt Materials & BoE Ledger (${snap.altLedger.characterCount} characters)`);
+      if (asArray(snap.altLedger.boeGear).length) add(`- **BoE Gear:** ${asArray(snap.altLedger.boeGear).map(b => `${b.name} (${b.owner} ${b.location})`).join(", ")}`);
+      if (asArray(snap.altLedger.materials).length) add(`- **Top Materials:** ${asArray(snap.altLedger.materials).slice(0, 25).map(m => `${m.name} x${m.total}`).join(", ")}`);
+      add("");
+    }
+
+    if (include.interfaceInfo && snap.interfaceInfo) {
+      const ui = snap.interfaceInfo;
+      add("## Interface & Addons");
+      if (asArray(ui.enabledAddons).length) add(`- **Enabled Addons (${asArray(ui.enabledAddons).length}):** ${asArray(ui.enabledAddons).map(a => a.version ? `${a.name} (${a.version})` : a.name).join(", ")}`);
+      add("");
+    }
+
+    if (include.completedQuests && snap.completedQuests && asArray(snap.completedQuests.ids).length) {
+      add(`## Completed Quest IDs (${snap.completedQuests.count || asArray(snap.completedQuests.ids).length})`);
+      add(asArray(snap.completedQuests.ids).join(","));
+      add("");
+    }
+
+    return out.join("\n");
+  }
+
+  // =========================================================================
+  // 4. APPLICATION STATE
+  // =========================================================================
+  const state = {
+    mode: "empty",
+    sourceLabel: "",
+    characters: {},
+    currentKey: null,
+    rawMarkdown: "",
+    activeTab: "overview",
+    invSearch: "",
+    questIdLookup: "",
+    repShowNeutral: false,
+    profSearch: "",
+    collSearch: "",
+    ledgerSearch: "",
+    exploreFilter: "",
+    exportFormat: "markdown",
+    exportInclude: Object.fromEntries(SECTIONS.map(s => [s.key, true])),
+  };
+
+  // =========================================================================
+  // 5. INPUT LOADING
+  // =========================================================================
+  function loadTextContent(rawText, label) {
+    const trimmed = (rawText || "").trim();
+    if (!trimmed) { showToast("Nothing to load — file or text was empty."); return; }
+
+    if (trimmed.startsWith("{") || trimmed.startsWith("[")) {
+      try {
+        const parsed = JSON.parse(trimmed);
+        if (parsed && parsed.chars && typeof parsed.chars === "object") { loadDBObject(parsed, label || "JSON Account DB"); return; }
+        const key = parsed.overview ? `${parsed.overview.name || "Character"}${parsed.overview.realm ? "-" + parsed.overview.realm : ""}` : "Imported Character";
+        state.mode = "structured";
+        state.sourceLabel = label || "JSON Snapshot";
+        state.characters = { [key]: parsed };
+        state.currentKey = key;
+        renderAll();
+        showToast("Loaded JSON character snapshot!");
+        return;
+      } catch (err) { console.warn("JSON parse failed:", err); }
+    }
+
+    if (/^\s*(?:--[^\n]*\n\s*)*[A-Za-z_][A-Za-z0-9_]*\s*=\s*\{/.test(trimmed)) {
+      try {
+        const luaRoot = parseLuaSavedVariables(trimmed);
+        const db = luaRoot.LuckyExportDB || Object.values(luaRoot).find(v => v && typeof v === "object" && v.chars) || luaRoot;
+        if (db && db.chars && typeof db.chars === "object") { loadDBObject(db, label || "LuckyExport.lua"); return; }
+        if (db && (db.overview || db.gear || db.bags)) {
+          const key = db.overview ? `${db.overview.name}${db.overview.realm ? "-" + db.overview.realm : ""}` : "Lua Character";
+          state.mode = "structured";
+          state.sourceLabel = label || "Lua Snapshot";
+          state.characters = { [key]: db };
+          state.currentKey = key;
+          renderAll();
+          showToast("Loaded Lua snapshot!");
+          return;
+        }
+        throw new Error("Could not find LuckyExportDB.chars inside Lua file.");
+      } catch (err) {
+        showToast("Lua parse error: " + err.message);
+        return;
+      }
+    }
+
+    state.mode = "markdown";
+    state.sourceLabel = label || "Markdown Export";
+    state.rawMarkdown = trimmed;
+    state.characters = {};
+    state.currentKey = null;
+    renderAll();
+    showToast("Loaded Markdown preview!");
+  }
+
+  function loadDBObject(db, label) {
+    const charsObj = db.chars || {};
+    const keys = Object.keys(charsObj);
+    if (!keys.length) { showToast("LuckyExportDB has no saved characters yet — run /le save in-game."); return; }
+
+    const normalized = {};
+    for (const k of keys) normalized[k] = normalizeCharFromDB(k, charsObj[k], charsObj, db.account || null);
+
+    keys.sort((a, b) => {
+      const aFull = charsObj[a].lastSnapshot ? 1 : 0;
+      const bFull = charsObj[b].lastSnapshot ? 1 : 0;
+      if (aFull !== bFull) return bFull - aFull;
+      return (normalized[b].overview?.level || 0) - (normalized[a].overview?.level || 0);
+    });
+
+    state.mode = "structured";
+    state.sourceLabel = `${label} (${keys.length} char${keys.length === 1 ? "" : "s"})`;
+    state.characters = normalized;
+    state.currentKey = keys[0];
+    renderAll();
+    showToast(`Loaded ${keys.length} character${keys.length === 1 ? "" : "s"} from ${label}`);
+  }
+
+  // =========================================================================
+  // 6. RENDERING ENGINE
+  // =========================================================================
+  const el = id => document.getElementById(id);
+
+  function showToast(msg) {
+    const t = el("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => t.classList.remove("show"), 2800);
+  }
+
+  function renderAll() {
+    el("sourceStatus").textContent = state.sourceLabel || "Local-first WoW: Forever character dashboard";
+
+    const charSelect = el("charSelect");
+    const keys = Object.keys(state.characters);
+    if (state.mode === "structured" && keys.length > 0) {
+      charSelect.classList.remove("hidden");
+      charSelect.innerHTML = keys.map(k => {
+        const ov = state.characters[k].overview || {};
+        const lbl = `${ov.name || k} (Lv ${ov.level || "?"} ${ov.class || ""})`;
+        return `<option value="${esc(k)}" ${k === state.currentKey ? "selected" : ""}>${esc(lbl)}</option>`;
+      }).join("");
+    } else {
+      charSelect.classList.add("hidden");
+    }
+
+    el("landingSection").classList.toggle("hidden", state.mode !== "empty");
+    el("dashboardSection").classList.toggle("hidden", state.mode !== "structured");
+    el("markdownSection").classList.toggle("hidden", state.mode !== "markdown");
+
+    if (state.mode === "structured") { renderHero(); renderActiveTab(); }
+    else if (state.mode === "markdown") renderMarkdownView();
+  }
+
+  function getSnap() { return state.characters[state.currentKey] || {}; }
+
+  function renderHero() {
+    const snap = getSnap();
+    const ov = snap.overview || {};
+    const spec = cleanSpecName(ov.spec || snap.talents?.spec, ov.class) || "";
+    const factionCls = (ov.faction || "").toLowerCase() === "alliance" ? "pill-blue"
+      : (ov.faction || "").toLowerCase() === "horde" ? "pill-danger" : "";
+    const loc = ov.subZone ? `${ov.zone} — ${ov.subZone}` : (ov.zone || "Unknown");
+    const xpPct = ov.xpMax > 0 ? Math.min(100, Math.round((ov.xp / ov.xpMax) * 100)) : 0;
+    const restedPct = ov.xpMax > 0 ? Math.min(100 - xpPct, Math.round(((ov.restedXP || 0) / ov.xpMax) * 100)) : 0;
+
+    el("heroBanner").innerHTML = `
+      <div class="hero-top">
+        <div>
+          <div class="hero-title">
+            <h2>${esc(ov.name || state.currentKey)}</h2>
+            ${ov.realm ? `<span class="hero-realm">${esc(ov.realm)}</span>` : ""}
+            ${ov.ruleset ? `<span class="pill pill-blue">${esc(ov.ruleset)}</span>` : ""}
+            ${ov.faction ? `<span class="pill ${factionCls}">${esc(ov.faction)}</span>` : ""}
+            ${snap.titles?.active ? `<span class="pill pill-purple">${esc(snap.titles.active)}</span>` : ""}
+          </div>
+          <div class="hero-meta">
+            <strong>Lv ${esc(ov.level || "?")} ${esc(ov.race || "")} ${esc(spec)} ${esc(ov.class || "")}</strong>
+            ${ov.guild ? `<span>• &lt;${esc(ov.guild)}&gt; (${esc(ov.guildRank || "Member")})</span>` : ""}
+            <span>• Location: <strong>${esc(loc)}</strong></span>
+            ${ov.hearthstone ? `<span>• Hearth: <strong>${esc(ov.hearthstone)}</strong></span>` : ""}
+            ${ov.exportedAt ? `<span>• Snapshot: ${esc(ov.exportedAt)}</span>` : ""}
+          </div>
+        </div>
+        <div class="hero-kpis">
+          <div class="kpi"><div class="kpi-label">Gold</div><div class="kpi-val gold-text">${esc(ov.gold || formatMoney(ov.goldCopper || 0))}</div></div>
+          ${ov.equippedItemLevel ? `<div class="kpi"><div class="kpi-label">Equipped iLvl</div><div class="kpi-val">${esc(ov.equippedItemLevel)}</div></div>` : ""}
+          ${snap.completedQuests ? `<div class="kpi"><div class="kpi-label">Quests Done</div><div class="kpi-val">${esc(snap.completedQuests.count || 0)}</div></div>` : ""}
+          ${ov.playedTotal ? `<div class="kpi"><div class="kpi-label">/played</div><div class="kpi-val">${esc(ov.playedTotal)}</div></div>` : ""}
+        </div>
+      </div>
+      ${ov.xpMax > 0 ? `
+      <div class="xp-wrap">
+        <div class="xp-row">
+          <span>Experience: <strong>${Number(ov.xp).toLocaleString()} / ${Number(ov.xpMax).toLocaleString()}</strong> (${xpPct}%)</span>
+          <span>${ov.restedXP > 0 ? `Rested XP: <strong>+${Number(ov.restedXP).toLocaleString()}</strong>` : "No rested XP"}</span>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill" style="width:${xpPct}%"></div>
+          ${restedPct > 0 ? `<div class="bar-rested" style="left:${xpPct}%;width:${restedPct}%"></div>` : ""}
+        </div>
+      </div>` : ""}
+    `;
+  }
+
+  function renderActiveTab() {
+    document.querySelectorAll("#tabBar .tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === state.activeTab));
+    const host = el("tabContent");
+    const snap = getSnap();
+    if (state.activeTab === "overview") host.innerHTML = renderOverviewTab(snap);
+    else if (state.activeTab === "gear") host.innerHTML = renderGearTab(snap);
+    else if (state.activeTab === "quests") host.innerHTML = renderQuestsTab(snap);
+    else if (state.activeTab === "inventory") host.innerHTML = renderInventoryTab(snap);
+    else if (state.activeTab === "professions") host.innerHTML = renderProfessionsTab(snap);
+    else if (state.activeTab === "achievements") host.innerHTML = renderAchievementsTab(snap);
+    else if (state.activeTab === "ledger") host.innerHTML = renderLedgerTab(snap);
+    else if (state.activeTab === "export") host.innerHTML = renderExportTab(snap);
+    bindTabEvents();
+  }
+
+  // --- TAB 1: OVERVIEW & STATS ---
+  function renderOverviewTab(snap) {
+    const st = snap.stats;
+    const rd = snap.riding;
+    const buffs = asArray(snap.buffs);
+    const cds = asArray(snap.cooldowns);
+    const lockouts = asArray(snap.lockouts);
+    const alts = snap.alts;
+
+    let statsHtml = `<div class="empty-state">No combat stats in this snapshot. Run <code>/le save</code> on this character.</div>`;
+    if (st) {
+      const boxes = [
+        ["Health", Number(st.health || 0).toLocaleString()],
+        [st.powerType || "Power", Number(st.power || 0).toLocaleString()],
+        ["Armor", Number(st.armor || 0).toLocaleString()],
+        ["Strength", st.strength], ["Agility", st.agility], ["Stamina", st.stamina], ["Intellect", st.intellect],
+      ];
+      if (st.spirit) boxes.push(["Spirit", st.spirit]);
+      if (st.attackPower > 0) boxes.push(["Attack Power", st.attackPower]);
+      if (st.rangedAttackPower) boxes.push(["Ranged AP", st.rangedAttackPower]);
+      if (st.spellPower > 0) boxes.push(["Spell Power", st.spellPower]);
+      if (st.healingPower) boxes.push(["Healing Power", st.healingPower]);
+      boxes.push(["Melee Crit", `${st.meleeCrit || 0}%`], ["Spell Crit", `${st.spellCrit || 0}%`]);
+      if (st.rangedCrit) boxes.push(["Ranged Crit", `${st.rangedCrit}%`]);
+      if (st.hit) boxes.push(["Hit", `${st.hit}%`]);
+      if (st.haste) boxes.push(["Haste", `${st.haste}%`]);
+      if (st.mastery) boxes.push(["Mastery", `${st.mastery}%`]);
+      if (st.versatility) boxes.push(["Versatility", `${st.versatility}%`]);
+      if (st.dodge) boxes.push(["Dodge", `${st.dodge}%`]);
+      if (st.parry) boxes.push(["Parry", `${st.parry}%`]);
+      if (st.block) boxes.push(["Block", `${st.block}%`]);
+
+      const res = st.resistances;
+      const resHtml = res ? `
+        <div class="mt-10 row-flex">
+          <span class="card-sub"><strong>Resistances:</strong></span>
+          <span class="pill">Arcane ${esc(res.arcane || 0)}</span>
+          <span class="pill">Fire ${esc(res.fire || 0)}</span>
+          <span class="pill">Frost ${esc(res.frost || 0)}</span>
+          <span class="pill">Nature ${esc(res.nature || 0)}</span>
+          <span class="pill">Shadow ${esc(res.shadow || 0)}</span>
+        </div>` : "";
+
+      statsHtml = `<div class="stat-grid">${boxes.map(([l, v]) => `<div class="stat-box"><div class="lbl">${esc(l)}</div><div class="val">${esc(v)}</div></div>`).join("")}</div>${resHtml}`;
+    }
+
+    const ridingHtml = rd ? `
+      <div class="row-flex mb-10">
+        <span class="pill pill-blue">${esc(rd.tier || "None")}${rd.speedPercent ? ` (+${rd.speedPercent}%)` : ""}</span>
+        ${rd.skillRank ? `<span class="pill">Skill ${rd.skillRank}/${rd.skillMax}</span>` : ""}
+      </div>
+      ${asArray(rd.racialSkills).length ? `<div class="mb-10"><div class="card-sub mb-10">Racial Riding</div><div class="tag-list">${asArray(rd.racialSkills).map(s => `<span class="tag">${esc(s)}</span>`).join("")}</div></div>` : ""}
+      ${asArray(rd.travelBonuses).length ? `<div><div class="card-sub mb-10">Class Travel Spells</div><div class="tag-list">${asArray(rd.travelBonuses).map(s => `<span class="tag">${esc(s)}</span>`).join("")}</div></div>` : ""}
+    ` : `<div class="empty-state">No riding data captured.</div>`;
+
+    const chars = asArray(alts?.characters);
+    const totalPlayedSec = Number(alts?.totalPlayedSeconds)
+      || chars.reduce((acc, ch) => acc + (Number(ch.playedTotalSeconds) || parseDurationSeconds(ch.playedTotal) || 0), 0);
+    const totalPlayedStr = alts?.totalPlayed || (totalPlayedSec > 0 ? formatDuration(totalPlayedSec) : null);
+
+    const rosterHtml = chars.length ? `
+      <div class="table-wrap"><table>
+        <thead><tr><th>Character</th><th>Level &amp; Class</th><th>Zone</th><th>Professions</th><th>Time Played</th><th>Gold</th></tr></thead>
+        <tbody>${chars.map(ch => {
+          const canSwitch = Boolean(state.characters[ch.key]);
+          const profStr = asArray(ch.professions).map(p => `${p.name} ${p.rank}/${p.maxRank}`).join(", ");
+          const playedStr = ch.playedTotal || (ch.playedTotalSeconds > 0 ? formatDuration(ch.playedTotalSeconds) : "");
+          return `<tr class="${canSwitch ? "clickable" : ""} ${ch.key === state.currentKey ? "current-row" : ""}" data-switch-char="${esc(ch.key)}">
+            <td><strong>${esc(ch.name)}</strong> ${ch.realm ? `<span class="card-sub">${esc(ch.realm)}</span>` : ""} ${ch.key === state.currentKey ? `<span class="pill pill-purple">Viewing</span>` : ""}</td>
+            <td>Lv ${esc(ch.level)} ${esc(ch.race)}${cleanSpecName(ch.spec, ch.class) ? " " + esc(cleanSpecName(ch.spec, ch.class)) : ""} ${esc(ch.class)}</td>
+            <td>${esc(ch.zone || "Unknown")}</td>
+            <td class="card-sub">${esc(profStr || "—")}</td>
+            <td class="card-sub">${playedStr ? `<strong>${esc(playedStr)}</strong>` : "—"}</td>
+            <td class="gold-text"><strong>${esc(ch.gold || formatMoney(ch.goldCopper))}</strong></td>
+          </tr>`;
+        }).join("")}</tbody>
+      </table></div>
+    ` : `<div class="empty-state">Log into your other characters once to build your account roster.</div>`;
+
+    return `
+      <div class="grid">
+        <div class="card col-8">
+          <div class="card-head"><h3 class="card-title">Core Combat Stats &amp; Resistances</h3></div>
+          ${statsHtml}
+        </div>
+        <div class="col-4" style="display:flex;flex-direction:column;gap:16px;">
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">Riding &amp; Travel</h3></div>
+            ${ridingHtml}
+          </div>
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">Active Buffs &amp; Cooldowns</h3></div>
+            ${buffs.length ? `<div class="mb-10"><div class="card-sub mb-10">Buffs</div><div class="tag-list">${buffs.map(b => `<span class="tag">${esc(b.name)}${b.stacks ? ` x${b.stacks}` : ""}${b.remaining ? ` <span class="card-sub">(${esc(b.remaining)})</span>` : ""}</span>`).join("")}</div></div>` : ""}
+            ${cds.length ? `<div><div class="card-sub mb-10">Cooldowns</div><div class="tag-list">${cds.map(c => `<span class="tag">${esc(c.name)} <span class="pill pill-warn">${esc(c.remaining)}</span></span>`).join("")}</div></div>` : ""}
+            ${!buffs.length && !cds.length ? `<div class="empty-state">No active buffs or long cooldowns.</div>` : ""}
+          </div>
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">Instance Lockouts</h3><span class="pill">${lockouts.length} active</span></div>
+            ${lockouts.length ? lockouts.map(lo => `<div class="quest-item"><strong>${esc(lo.name)}</strong> ${lo.progress}/${lo.totalBosses} • <span class="pill pill-warn">${esc(lo.resetIn)}</span></div>`).join("") : `<div class="empty-state">No active dungeon or raid lockouts.</div>`}
+          </div>
+        </div>
+        <div class="card col-12">
+          <div class="card-head">
+            <h3 class="card-title">Account Roster</h3>
+            ${alts ? `<div class="row-flex">
+              <span class="pill pill-blue">${esc(alts.count)} character${alts.count === 1 ? "" : "s"} • Total Gold: <strong class="gold-text">${esc(alts.totalGold)}</strong></span>
+              <span class="pill pill-purple" title="Run /played or click Grab /played on each alt to include them">Total /played: <strong>${esc(totalPlayedStr || "—")}</strong></span>
+            </div>` : ""}
+          </div>
+          ${rosterHtml}
+        </div>
+      </div>
+    `;
+  }
+
+  // --- TAB 2: GEAR & BUILD ---
+  function renderGearTab(snap) {
+    const gear = asArray(snap.gear);
+    const eqSets = asArray(snap.equipmentSets);
+    const emptyCombat = gear.filter(g => g.empty && !g.isCosmetic && !g.coveredByTwoHand).map(g => g.slot);
+    const talents = snap.talents;
+    const legacy = snap.legacyTraits;
+    const spells = asArray(snap.utilitySpells);
+
+    const gearHtml = gear.length ? `
+      ${emptyCombat.length ? `<div class="mb-10"><span class="pill pill-warn">Empty Gear Slots: ${esc(emptyCombat.join(", "))}</span></div>` : ""}
+      <div class="gear-grid">${gear.map(g => {
+        if (g.empty) {
+          if (g.coveredByTwoHand) {
+            return `<div class="gear-row"><div class="gear-row-top"><span class="slot-tag">${esc(g.slot)}</span><span class="pill pill-blue">2H Equipped</span></div><div class="empty-state" style="padding:0">Covered by two-handed Main Hand</div></div>`;
+          }
+          return `<div class="gear-row ${g.isCosmetic ? "" : "empty-combat"}"><div class="gear-row-top"><span class="slot-tag">${esc(g.slot)}</span><span class="pill ${g.isCosmetic ? "" : "pill-warn"}">Empty</span></div><div class="empty-state" style="padding:0">${g.isCosmetic ? "No cosmetic equipped" : "Open upgrade slot"}</div></div>`;
+        }
+        const qCls = `q${g.quality ?? 1}`;
+        const gems = asArray(g.gems);
+        const stats = asArray(g.stats);
+        return `<div class="gear-row">
+          <div class="gear-row-top"><span class="slot-tag">${esc(g.slot)}</span>${g.itemLevel ? `<span class="pill">iLvl ${esc(g.itemLevel)}</span>` : ""}</div>
+          <div class="gear-name ${qCls}">${esc(g.name)}</div>
+          ${stats.length ? `<div class="gear-extras" style="color:var(--text-muted)">${esc(stats.join(" • "))}</div>` : ""}
+          <div class="gear-extras">
+            ${g.enchant ? `<span class="enchant-text">✦ ${esc(g.enchant)}</span>` : (!g.isCosmetic ? `<span style="color:var(--text-dim)">No enchant</span>` : "")}
+            ${gems.length ? `<span class="gem-text">◆ ${esc(gems.join(", "))}</span>` : ""}
+          </div>
+        </div>`;
+      }).join("")}</div>
+    ` : `<div class="empty-state">No equipped gear data in this snapshot.</div>`;
+
+    const tList = asArray(talents?.talents);
+    const savedLO = asArray(talents?.savedLoadouts);
+    const talentsHtml = talents ? `
+      <div class="row-flex mb-10">
+        ${cleanSpecName(talents.spec, snap.overview?.class) ? `<span class="pill pill-purple">Spec: ${esc(cleanSpecName(talents.spec, snap.overview?.class))}</span>` : ""}
+        <span class="pill pill-blue">${esc(talents.pointsSpent || 0)} spent</span>
+        ${(talents.pointsUnspent || 0) > 0 ? `<span class="pill pill-warn">${esc(talents.pointsUnspent)} unspent!</span>` : `<span class="pill">0 unspent</span>`}
+        <span class="pill ${talents.dualSpecUnlocked ? "pill-ok" : ""}">Dual Spec: ${talents.dualSpecUnlocked ? "Unlocked" : "Not unlocked"}</span>
+      </div>
+      ${tList.length ? `<div class="tag-list">${tList.map(t => `<span class="tag"><strong>${esc(t.name)}</strong>${t.maxRank > 1 ? ` <span class="card-sub">(${t.rank}/${t.maxRank})</span>` : ""}</span>`).join("")}</div>` : `<div class="empty-state">No talent nodes recorded.</div>`}
+      ${savedLO.length ? `<div class="mt-10"><div class="card-sub mb-10"><strong>Secondary / Saved Loadouts</strong></div>${savedLO.map(lo => `<div class="quest-item"><strong>${esc(lo.name)}</strong> (${esc(lo.pointsSpent || 0)} pts): ${asArray(lo.talents).map(x => x.name).join(", ") || "Empty"}</div>`).join("")}</div>` : ""}
+      ${talents.loadoutString ? `<div class="mt-10"><button class="btn btn-sm" id="btnCopyLoadout">Copy Talent Import String</button></div>` : ""}
+    ` : `<div class="empty-state">No talent data captured.</div>`;
+
+    const ltTraits = asArray(legacy?.traits);
+    const legacyHtml = (legacy && (ltTraits.length || legacy.pointsUnspent > 0)) ? `
+      <div class="row-flex mb-10">
+        <span class="pill pill-purple">${esc(legacy.pointsSpent || 0)} Legacy pts spent</span>
+        ${(legacy.pointsUnspent || 0) > 0 ? `<span class="pill pill-warn">${esc(legacy.pointsUnspent)} unspent!</span>` : `<span class="pill">0 unspent</span>`}
+      </div>
+      <div class="tag-list">${ltTraits.map(t => `<span class="tag"><strong>${esc(t.name)}</strong>${t.maxRank > 1 ? ` <span class="card-sub">(${t.rank}/${t.maxRank})</span>` : ""}</span>`).join("")}</div>
+    ` : `<div class="empty-state">No active WoW: Forever Legacy traits (unlocks at Lv 25).</div>`;
+
+    return `
+      <div class="grid">
+        <div class="card col-12">
+          <div class="card-head">
+            <h3 class="card-title">Equipped Gear, Stats, Enchants &amp; Gems</h3>
+            <span class="card-sub">${gear.filter(g => !g.empty).length} equipped / ${gear.length} slots</span>
+          </div>
+          ${gearHtml}
+          ${eqSets.length ? `
+            <div class="mt-10">
+              <div class="card-sub mb-10"><strong>Saved Equipment Sets</strong></div>
+              <div class="row-flex">${eqSets.map(eq => `<span class="pill ${eq.isEquipped ? "pill-ok" : "pill-blue"}">${esc(eq.name)} (${eq.numItems || 0} items)${eq.isEquipped ? " • Equipped" : ""}</span>`).join("")}</div>
+            </div>` : ""}
+        </div>
+        <div class="card col-6"><div class="card-head"><h3 class="card-title">Class Talents &amp; Dual Spec</h3></div>${talentsHtml}</div>
+        <div class="card col-6"><div class="card-head"><h3 class="card-title">WoW: Forever Legacy Traits</h3></div>${legacyHtml}</div>
+        ${spells.length ? `
+        <div class="card col-12">
+          <div class="card-head"><h3 class="card-title">Utility &amp; Class Spellbook Highlights</h3><span class="pill">${spells.length} spells</span></div>
+          <div class="tag-list">${spells.map(s => `<span class="tag">${esc(s)}</span>`).join("")}</div>
+        </div>` : ""}
+      </div>
+    `;
+  }
+
+  // --- TAB 3: QUESTS, WORLD & PVP ---
+  function renderQuestsTab(snap) {
+    const quests = asArray(snap.activeQuests);
+    const byZone = {};
+    for (const q of quests) { const z = q.zone || "General"; if (!byZone[z]) byZone[z] = []; byZone[z].push(q); }
+
+    const questsHtml = quests.length ? Object.entries(byZone).map(([z, list]) => `
+      <div class="quest-zone">
+        <h4>${esc(z)} (${list.length})</h4>
+        ${list.map(q => `
+          <div class="quest-item">
+            <div class="quest-head">
+              <div><strong>[Lv ${esc(q.level)}] ${esc(q.title)}</strong> <span class="card-sub mono">#${esc(q.questID)}</span></div>
+              ${q.isComplete ? `<span class="pill pill-ok">Ready to Turn In</span>` : `<span class="pill">In Progress</span>`}
+            </div>
+            ${!q.isComplete && asArray(q.objectives).length ? `<ul class="quest-obj">${asArray(q.objectives).map(o => `<li class="${o.finished ? "done" : ""}">${esc(o.text)}</li>`).join("")}</ul>` : ""}
+          </div>`).join("")}
+      </div>`).join("") : `<div class="empty-state">No active quests in quest log.</div>`;
+
+    const allReps = asArray(snap.reputations);
+    const reps = state.repShowNeutral ? allReps : allReps.filter(r => r.reaction !== 4 || (r.progress || 0) !== 0);
+    const repsHtml = reps.length ? reps.map(r => {
+      const pct = r.standing === "Exalted" ? 100 : (r.max > 0 ? Math.min(100, Math.max(0, Math.round((r.progress / r.max) * 100))) : 0);
+      return `<div class="rep-row"><div class="rep-head"><strong>${esc(r.name)}</strong><span class="card-sub">${esc(r.standing)}${r.standing !== "Exalted" ? ` (${r.progress}/${r.max})` : ""}</span></div><div class="rep-bar"><div class="rep-fill rep-${esc(r.reaction || 4)}" style="width:${pct}%"></div></div></div>`;
+    }).join("") : `<div class="empty-state">No non-baseline reputations yet.</div>`;
+
+    const fp = snap.flightPaths;
+    const fpHtml = (fp && asArray(fp.continents).length) ? asArray(fp.continents).map(c => `
+      <div class="mb-10"><div class="card-sub mb-10"><strong>${esc(c.name)}</strong> (${esc(c.count)} nodes)</div><div class="tag-list">${asArray(c.nodes).map(n => `<span class="tag">${esc(n)}</span>`).join("")}</div></div>
+    `).join("") : `<div class="empty-state">No flight paths cached yet.</div>`;
+
+    const pvp = snap.pvp;
+    const pvpHtml = pvp ? `
+      <div class="stat-grid">
+        <div class="stat-box"><div class="lbl">Current Rank</div><div class="val">${esc(pvp.rankName || "Unranked")}</div></div>
+        <div class="stat-box"><div class="lbl">Rank Progress</div><div class="val">${esc(pvp.rankProgressPercent || 0)}%</div></div>
+        <div class="stat-box"><div class="lbl">Lifetime HKs</div><div class="val">${esc(pvp.lifetimeHK || 0)}</div></div>
+        <div class="stat-box"><div class="lbl">This Week</div><div class="val">${esc(pvp.thisWeekHK || 0)} HK / ${esc(pvp.thisWeekHonor || 0)}</div></div>
+      </div>` : `<div class="empty-state">No PvP data captured.</div>`;
+
+    const ex = snap.exploration;
+    const ef = state.exploreFilter.trim().toLowerCase();
+    const compZones = asArray(ex?.completedZones).filter(z => !ef || z.toLowerCase().includes(ef));
+    const progZones = asArray(ex?.inProgressZones).filter(z => !ef || (z.zone || "").toLowerCase().includes(ef) || asArray(z.missing).some(m => m.toLowerCase().includes(ef)));
+
+    const cq = snap.completedQuests;
+    const cqIDs = asArray(cq?.ids);
+    let lookupMsg = "";
+    if (state.questIdLookup.trim()) {
+      const qNum = Number(state.questIdLookup.trim());
+      if (!isNaN(qNum) && cqIDs.length) {
+        lookupMsg = cqIDs.includes(qNum) ? `<span class="pill pill-ok">Quest #${qNum} is COMPLETED</span>` : `<span class="pill pill-warn">Quest #${qNum} is NOT in completed list</span>`;
+      }
+    }
+
+    return `
+      <div class="grid">
+        <div class="card col-6">
+          <div class="card-head"><h3 class="card-title">Active Quests</h3><span class="pill pill-blue">${quests.length} active</span></div>
+          ${questsHtml}
+        </div>
+        <div class="col-6" style="display:flex;flex-direction:column;gap:16px;">
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">Reputations</h3><label class="card-sub" style="cursor:pointer;"><input type="checkbox" id="chkRepNeutral" ${state.repShowNeutral ? "checked" : ""}> Show Neutral</label></div>
+            ${repsHtml}
+          </div>
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">PvP Rank &amp; Honor</h3></div>
+            ${pvpHtml}
+          </div>
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">Completed Quest Lookup</h3><span class="pill">${esc(cq?.count || 0)} completed</span></div>
+            <div class="row-flex"><input type="text" id="questLookupInput" class="input" placeholder="Check Quest ID (e.g. 1453)..." value="${esc(state.questIdLookup)}">${lookupMsg}</div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">Unlocked Flight Paths</h3><span class="pill">${esc(fp?.totalCount || 0)} known</span></div>
+            ${fpHtml}
+          </div>
+        </div>
+        ${ex && ex.totalZones > 0 ? `
+        <div class="card col-12">
+          <div class="card-head">
+            <h3 class="card-title">All-Zone Exploration Map (${esc(ex.completedCount || 0)}/${esc(ex.totalZones)} completed)</h3>
+            <input type="text" id="exploreFilterInput" class="input" placeholder="Filter zones or missing subzones..." value="${esc(state.exploreFilter)}">
+          </div>
+          ${compZones.length ? `<div class="mb-10"><div class="inv-cat-title">100% Explored (${compZones.length})</div><div class="tag-list">${compZones.map(z => `<span class="tag pill-ok">${esc(z)}</span>`).join("")}</div></div>` : ""}
+          <div class="inv-cat-title">In Progress / Unexplored (${progZones.length})</div>
+          <div class="gear-grid">${progZones.map(z => `
+            <div class="gear-row">
+              <div class="gear-row-top"><strong>${esc(z.zone)}</strong><span class="pill pill-blue">${esc(z.progress || "0%")} (${esc(z.percent || 0)}%)</span></div>
+              <div class="rep-bar"><div class="bar-fill" style="width:${esc(z.percent || 0)}%"></div></div>
+              ${asArray(z.missing).length ? `<div class="card-sub">Missing: ${esc(asArray(z.missing).join(", "))}</div>` : ""}
+            </div>`).join("")}</div>
+        </div>` : ""}
+      </div>
+    `;
+  }
+
+  // --- TAB 4: INVENTORY & ECONOMY ---
+  function renderCategorizedItems(items, filter) {
+    const q = (filter || "").trim().toLowerCase();
+    const list = asArray(items).filter(it => !q || (it.name || "").toLowerCase().includes(q) || (it.category || "").toLowerCase().includes(q) || (it.bind || "").toLowerCase().includes(q));
+    if (!list.length) return `<div class="empty-state">${q ? "No matching items." : "Empty."}</div>`;
+
+    const byCat = {};
+    for (const it of list) { const cat = it.category || "Other"; if (!byCat[cat]) byCat[cat] = []; byCat[cat].push(it); }
+    return Object.entries(byCat).map(([cat, arr]) => `
+      <div class="inv-cat">
+        <div class="inv-cat-title">${esc(cat)} (${arr.length})</div>
+        <div class="tag-list">${arr.map(it => {
+          const isBoE = it.bind === "BoE" && (it.quality || 1) >= 2;
+          return `<span class="tag q${it.quality ?? 1} ${isBoE ? "tag-boe" : ""}">${esc(it.name)}${it.count > 1 ? ` <strong>x${esc(it.count)}</strong>` : ""}${isBoE ? ` <span class="card-sub">[BoE]</span>` : ""}</span>`;
+        }).join("")}</div>
+      </div>`).join("");
+  }
+
+  function renderInventoryTab(snap) {
+    const q = state.invSearch;
+    const bags = snap.bags;
+    const bankP = snap.bank?.personal;
+    const bankW = snap.bank?.warband;
+    const gb = snap.guildBank;
+    const mb = snap.mailbox;
+    const ah = snap.auctions;
+    const cur = asArray(snap.currencies);
+
+    const valRow = c => (c && (c.vendorValueCopper > 0 || c.ahValueCopper > 0)) ? `
+      <div class="row-flex mb-10">
+        ${c.vendorValueCopper > 0 ? `<span class="pill">Vendor: ${esc(c.vendorValue || formatMoney(c.vendorValueCopper))}</span>` : ""}
+        ${c.ahValueCopper > 0 ? `<span class="pill pill-ok">Auctionator Est: ${esc(c.ahValue || formatMoney(c.ahValueCopper))}</span>` : ""}
+        ${asArray(c.boeItems).length ? `<span class="pill pill-purple">${asArray(c.boeItems).length} Unbound BoE</span>` : ""}
+      </div>` : "";
+
+    const equippedBagsHtml = bags && asArray(bags.equippedBags).length ? `
+      <div class="row-flex mb-10">${asArray(bags.equippedBags).map(b => `<span class="pill ${b.slots === 0 ? "pill-warn" : b.slots <= 10 ? "pill-purple" : "pill-blue"}">${esc(b.name)} (${esc(b.slots)})</span>`).join("")}</div>` : "";
+
+    const ahListings = asArray(ah?.listings).filter(l => !q || (l.name || "").toLowerCase().includes(q.toLowerCase()));
+
+    return `
+      <div class="card mb-10">
+        <div class="row-flex" style="justify-content:space-between;">
+          <input type="text" id="invSearchInput" class="input search-bar" placeholder="Search items (or type 'BoE') across Bags, Banks, Mail &amp; AH..." value="${esc(q)}">
+          <div class="row-flex">${cur.map(c => `<span class="pill pill-purple">${esc(c.name)}: <strong>${esc(c.quantity)}</strong></span>`).join("")}</div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card col-6">
+          <div class="card-head"><h3 class="card-title">Bags</h3>${bags ? `<span class="pill">${esc(bags.usedSlots || 0)} / ${esc(bags.totalSlots || 0)} used</span>` : ""}</div>
+          ${valRow(bags)}${equippedBagsHtml}
+          ${bags ? renderCategorizedItems(bags.items, q) : `<div class="empty-state">No bag data captured.</div>`}
+        </div>
+
+        <div class="card col-6">
+          <div class="card-head"><h3 class="card-title">Personal Bank</h3>${bankP ? `<span class="pill">${esc(bankP.usedSlots || 0)} / ${esc(bankP.totalSlots || 0)} used • ${esc(formatTimestamp(bankP.updatedAt))}</span>` : `<span class="pill pill-warn">Open bank once</span>`}</div>
+          ${valRow(bankP)}
+          ${bankP ? renderCategorizedItems(bankP.items, q) : `<div class="empty-state">Open your bank once in-game so LuckyExport caches it.</div>`}
+          ${bankW ? `<div class="card-head mt-10"><h3 class="card-title">Warband Bank</h3><span class="pill">${esc(bankW.usedSlots || 0)} / ${esc(bankW.totalSlots || 0)} used</span></div>${renderCategorizedItems(bankW.items, q)}` : ""}
+        </div>
+
+        ${gb ? `
+        <div class="card col-12">
+          <div class="card-head">
+            <h3 class="card-title">Guild Bank — &lt;${esc(gb.guild || "Guild")}&gt;</h3>
+            <span class="pill pill-blue">${esc(gb.usedSlots || 0)} / ${esc(gb.totalSlots || 0)} used • Gold: <strong class="gold-text">${esc(gb.money || "0c")}</strong></span>
+          </div>
+          ${renderCategorizedItems(gb.items, q)}
+        </div>` : ""}
+
+        <div class="card col-6">
+          <div class="card-head"><h3 class="card-title">Mailbox</h3>${mb ? `<span class="pill">${esc(mb.mailCount || 0)} mails</span>` : `<span class="pill pill-warn">Open mailbox once</span>`}</div>
+          ${mb ? `
+            <div class="row-flex mb-10">
+              ${(mb.moneyCopper || 0) > 0 ? `<span class="pill pill-ok">Gold: ${esc(mb.money || formatMoney(mb.moneyCopper))}</span>` : ""}
+              ${(mb.unreadCount || 0) > 0 ? `<span class="pill pill-blue">Unread: ${esc(mb.unreadCount)}</span>` : ""}
+              ${mb.soonestExpiryDays && mb.soonestExpiryDays < 7 ? `<span class="pill pill-danger">Expires in ${esc(mb.soonestExpiryDays)}d!</span>` : ""}
+            </div>
+            ${renderCategorizedItems(mb.items, q)}
+          ` : `<div class="empty-state">Open a mailbox once in-game to cache incoming mail &amp; gold.</div>`}
+        </div>
+
+        <div class="card col-6">
+          <div class="card-head"><h3 class="card-title">Auction House Listings</h3>${ah ? `<span class="pill">${esc(ah.activeCount || 0)} active / ${esc(ah.soldCount || 0)} sold</span>` : `<span class="pill pill-warn">Open AH once</span>`}</div>
+          ${ah ? `
+            <div class="row-flex mb-10">
+              ${(ah.activeCount || 0) > 0 ? `<span class="pill pill-blue">Active: ${esc(ah.totalBuyout || formatMoney(ah.totalBuyoutCopper))}</span>` : ""}
+              ${(ah.soldCount || 0) > 0 ? `<span class="pill pill-ok">Sold Pending: ${esc(ah.totalSold || formatMoney(ah.totalSoldCopper))}</span>` : ""}
+            </div>
+            ${ahListings.length ? `<div class="table-wrap"><table><thead><tr><th>Item</th><th>Qty</th><th>Value</th><th>Status</th><th>Time</th></tr></thead><tbody>${ahListings.map(l => `<tr><td><strong>${esc(l.name)}</strong></td><td>${esc(l.quantity || 1)}</td><td class="gold-text">${esc(l.totalValue || formatMoney(l.totalValueCopper))}</td><td><span class="pill ${l.status === "Sold" ? "pill-ok" : "pill-blue"}">${esc(l.status)}</span></td><td class="card-sub">${esc(l.timeLeft || "—")}</td></tr>`).join("")}</tbody></table></div>` : `<div class="empty-state">No matching auction listings.</div>`}
+          ` : `<div class="empty-state">Open the Auction House once in-game to cache your listings.</div>`}
+        </div>
+      </div>
+    `;
+  }
+
+  // --- TAB 5: PROFESSIONS, CAMPING & WARDROBE ---
+  function renderProfessionsTab(snap) {
+    const profs = asArray(snap.skills?.professions);
+    const specs = asArray(snap.skills?.specializations);
+    const other = asArray(snap.skills?.otherSkills);
+    const camp = snap.camping;
+    const ward = snap.wardrobe;
+    const pq = state.profSearch.trim().toLowerCase();
+    const cq = state.collSearch.trim().toLowerCase();
+
+    const mounts = asArray(snap.collections?.mounts).filter(m => !cq || m.toLowerCase().includes(cq));
+    const pets = asArray(snap.collections?.pets).filter(p => !cq || p.toLowerCase().includes(cq));
+    const toys = asArray(snap.collections?.toys).filter(t => !cq || t.toLowerCase().includes(cq));
+
+    const profsHtml = profs.length ? profs.map(p => {
+      const pct = p.maxRank > 0 ? Math.min(100, Math.round((p.rank / p.maxRank) * 100)) : 0;
+      const recs = asArray(p.recipes).filter(r => !pq || (r.name || "").toLowerCase().includes(pq));
+      return `
+        <div class="quest-item">
+          <div class="quest-head">
+            <strong>${esc(p.name)}</strong>
+            <div class="row-flex">
+              ${p.unlearnedCount > 0 ? `<span class="pill">${esc(p.unlearnedCount)} unlearned visible</span>` : ""}
+              <span class="pill pill-blue">${esc(p.rank)} / ${esc(p.maxRank)}</span>
+            </div>
+          </div>
+          <div class="rep-bar mt-10"><div class="bar-fill" style="width:${pct}%"></div></div>
+          ${asArray(p.recipes).length ? `
+            <div class="card-sub mt-10 mb-10">Cached Recipes (${recs.length}${pq ? " matching" : ""} of ${asArray(p.recipes).length})</div>
+            <div class="tag-list">${recs.map(r => `<span class="tag">${esc(r.name)}</span>`).join("")}</div>
+          ` : `<div class="card-sub mt-10">Open ${esc(p.name)} in-game once to cache recipes.</div>`}
+        </div>`;
+    }).join("") : `<div class="empty-state">No professions learned.</div>`;
+
+    return `
+      <div class="grid">
+        <div class="card col-12">
+          <div class="card-head">
+            <h3 class="card-title">Professions &amp; Cached Recipes</h3>
+            <input type="text" id="profSearchInput" class="input" placeholder="Search known recipes..." value="${esc(state.profSearch)}">
+          </div>
+          ${specs.length ? `<div class="row-flex mb-10"><span class="card-sub"><strong>Specializations:</strong></span>${specs.map(s => `<span class="pill pill-purple">${esc(s)}</span>`).join("")}</div>` : ""}
+          ${profsHtml}
+          ${other.length ? `<div class="mt-10"><div class="card-sub mb-10"><strong>Other Skills</strong></div><div class="tag-list">${other.map(s => `<span class="tag">${esc(s.name)} <strong>${esc(s.rank)}/${esc(s.maxRank)}</strong></span>`).join("")}</div></div>` : ""}
+        </div>
+
+        <div class="card col-6">
+          <div class="card-head"><h3 class="card-title">Campsite Blueprints</h3><span class="pill pill-ok">${esc(asArray(camp?.learned).length)} learned</span></div>
+          ${(camp && !camp.needsCache) ? `
+            <div class="mb-10"><div class="inv-cat-title">Learned Blueprints</div><div class="tag-list">${asArray(camp.learned).map(b => `<span class="tag pill-ok">${esc(b.name)} <span class="card-sub">(${esc(b.prof)})</span></span>`).join("") || `<span class="empty-state">None detected in cached professions</span>`}</div></div>
+            <div><div class="inv-cat-title">Missing for Your Professions</div><div class="tag-list">${asArray(camp.missingForMyProfs).map(b => `<span class="tag">${esc(b.name)} <span class="card-sub">(${esc(b.prof)})</span></span>`).join("") || `<span class="empty-state">All tracked blueprints for cached professions learned!</span>`}</div></div>
+            ${asArray(camp.uncachedProfs).length ? `<div class="card-sub mt-10">Open to scan: <strong>${esc(asArray(camp.uncachedProfs).join(", "))}</strong></div>` : ""}
+          ` : `<div class="empty-state">Open your profession windows once in-game so LuckyExport can scan learned vs. missing Camping blueprints.</div>`}
+        </div>
+
+        <div class="card col-6">
+          <div class="card-head">
+            <h3 class="card-title">Wardrobe / Transmog Summary</h3>
+            ${(ward && ((ward.totalAppearances || 0) > 0 || (ward.completedSets || 0) > 0 || (ward.illusionsCollected || 0) > 0)) ? `<span class="pill pill-purple">${esc(ward.totalAppearances || 0)} appearances • ${esc(ward.completedSets || 0)}/${esc(ward.totalSets || 0)} sets${ward.illusionsCollected > 0 ? ` • ${esc(ward.illusionsCollected)} illusions` : ""}</span>` : ""}
+          </div>
+          ${ward && asArray(ward.categories).some(c => (c.collected || 0) > 0) ? `
+            <div class="stat-grid">${asArray(ward.categories).filter(c => (c.collected || 0) > 0).map(c => `<div class="stat-box"><div class="lbl">${esc(c.name)}</div><div class="val">${esc(c.collected)} / ${esc(c.total)}</div></div>`).join("")}</div>
+            ${asArray(ward.completedSetNames).length ? `<div class="mt-10"><div class="inv-cat-title">Completed Sets</div><div class="tag-list">${asArray(ward.completedSetNames).map(s => `<span class="tag pill-ok">${esc(s)}</span>`).join("")}</div></div>` : ""}
+          ` : `<div class="empty-state">No wardrobe appearances recorded yet — open Collections (Shift+P) once in-game if needed.</div>`}
+        </div>
+
+        <div class="card col-12">
+          <div class="card-head">
+            <h3 class="card-title">Collections (Mounts, Pets &amp; Toys)</h3>
+            <input type="text" id="collSearchInput" class="input" placeholder="Filter collections..." value="${esc(state.collSearch)}">
+          </div>
+          <div class="grid">
+            <div class="col-4"><div class="inv-cat-title">Mounts (${mounts.length})</div>${mounts.length ? `<div class="tag-list">${mounts.map(m => `<span class="tag">${esc(m)}</span>`).join("")}</div>` : `<div class="empty-state">None</div>`}</div>
+            <div class="col-4"><div class="inv-cat-title">Companion Pets (${pets.length})</div>${pets.length ? `<div class="tag-list">${pets.map(p => `<span class="tag">${esc(p)}</span>`).join("")}</div>` : `<div class="empty-state">None</div>`}</div>
+            <div class="col-4"><div class="inv-cat-title">Toys (${toys.length})</div>${toys.length ? `<div class="tag-list">${toys.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : `<div class="empty-state">None</div>`}</div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  // --- TAB 6: ACHIEVEMENTS & LEGACY ---
+  function renderAchievementsTab(snap) {
+    const ach = snap.achievements;
+    const lc = ach?.legacyChallenges;
+    const near = asArray(ach?.nearComplete);
+    const cats = asArray(ach?.byCategory);
+    const titles = snap.titles;
+
+    return `
+      <div class="grid">
+        <div class="card col-12">
+          <div class="card-head">
+            <h3 class="card-title">Achievement Overview</h3>
+            <div class="row-flex">
+              <span class="pill pill-blue">${esc(ach?.completedCount || 0)} / ${esc(ach?.totalCount || 0)} completed</span>
+              ${(ach?.totalPoints || 0) > 0 ? `<span class="pill pill-purple">${esc(ach.totalPoints)} pts</span>` : ""}
+            </div>
+          </div>
+          ${cats.length ? `<div class="stat-grid">${cats.map(c => `<div class="stat-box"><div class="lbl">${esc(c.name)}</div><div class="val">${esc(c.completed)} / ${esc(c.total)}</div></div>`).join("")}</div>` : `<div class="empty-state">No category totals recorded.</div>`}
+        </div>
+
+        <div class="card col-6">
+          <div class="card-head">
+            <h3 class="card-title">Legacy Challenges</h3>
+            ${lc ? `<span class="pill pill-purple">${esc(lc.completedCount || 0)} / ${esc(lc.totalCount || 0)} done</span>` : ""}
+          </div>
+          ${lc && (lc.totalCount > 0) ? `
+            ${asArray(lc.completed).length ? `<div class="mb-10"><div class="inv-cat-title">Completed (${asArray(lc.completed).length})</div><div class="tag-list">${asArray(lc.completed).map(n => `<span class="tag pill-ok">${esc(n)}</span>`).join("")}</div></div>` : ""}
+            ${asArray(lc.inProgress).length ? `<div><div class="inv-cat-title">In Progress</div>${asArray(lc.inProgress).map(c => `<div class="quest-item"><div class="quest-head"><strong>${esc(c.name)}</strong><span class="pill pill-blue">${esc(c.progress || (c.percent + "%"))}</span></div></div>`).join("")}</div>` : `<div class="empty-state">No in-progress Legacy challenges tracked yet.</div>`}
+          ` : `<div class="empty-state">No Legacy Challenge category detected in this snapshot.</div>`}
+        </div>
+
+        <div class="card col-6">
+          <div class="card-head"><h3 class="card-title">Earned Titles</h3><span class="pill">${esc(titles?.count || asArray(titles?.earned).length)}</span></div>
+          ${titles?.active ? `<div class="mb-10">Active: <span class="pill pill-purple">${esc(titles.active)}</span></div>` : ""}
+          ${asArray(titles?.earned).length ? `<div class="tag-list">${asArray(titles.earned).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : `<div class="empty-state">No titles unlocked yet.</div>`}
+        </div>
+
+        <div class="card col-12">
+          <div class="card-head"><h3 class="card-title">Near-Complete &amp; Tracked Achievements</h3><span class="pill">${near.length} items</span></div>
+          ${near.length ? near.map(a => `
+            <div class="quest-item">
+              <div class="quest-head">
+                <div>${a.tracked ? `<span class="pill pill-purple">Tracked</span> ` : ""}<strong>${esc(a.name)}</strong> <span class="card-sub">(${esc(a.category)})</span></div>
+                <span class="pill pill-blue">${esc(a.progress)} • ${esc(a.percent)}%</span>
+              </div>
+              <div class="rep-bar mt-10"><div class="bar-fill" style="width:${esc(a.percent || 0)}%"></div></div>
+              ${asArray(a.missing).length ? `<div class="card-sub mt-10">Missing: ${esc(asArray(a.missing).join(", "))}${(a.remaining || 0) > asArray(a.missing).length ? ` (+${a.remaining - asArray(a.missing).length} more)` : ""}</div>` : ""}
+            </div>`).join("") : `<div class="empty-state">No tracked or 60%+ near-complete achievements found.</div>`}
+        </div>
+      </div>
+    `;
+  }
+
+  // --- TAB 7: CROSS-ALT LEDGER & UI BACKUP ---
+  function renderLedgerTab(snap) {
+    const lg = snap.altLedger;
+    const ui = snap.interfaceInfo;
+    const lq = state.ledgerSearch.trim().toLowerCase();
+
+    const mats = asArray(lg?.materials).filter(m => !lq || (m.name || "").toLowerCase().includes(lq) || asArray(m.holders).some(h => (h.location || "").toLowerCase().includes(lq)));
+    const boes = asArray(lg?.boeGear).filter(b => !lq || (b.name || "").toLowerCase().includes(lq) || (b.owner || "").toLowerCase().includes(lq));
+    const gMacros = asArray(ui?.macros?.global);
+    const cMacros = asArray(ui?.macros?.character);
+    const addons = asArray(ui?.enabledAddons);
+
+    return `
+      <div class="grid">
+        <div class="card col-12">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">Cross-Alt Materials &amp; BoE Ledger</h3>
+              <div class="card-sub">Aggregated across ${esc(lg?.characterCount || 1)} saved character(s) — bags, personal banks, and mailboxes.</div>
+            </div>
+            <input type="text" id="ledgerSearchInput" class="input" placeholder="Find material, BoE, or alt name..." value="${esc(state.ledgerSearch)}">
+          </div>
+
+          ${boes.length ? `
+          <div class="mb-10">
+            <div class="inv-cat-title">Account-Wide Unbound BoE Gear (${boes.length})</div>
+            <div class="tag-list">${boes.map(b => `<span class="tag q${b.quality ?? 2} tag-boe">${esc(b.name)}${b.count > 1 ? ` x${b.count}` : ""} <span class="card-sub">— ${esc(b.owner)} (${esc(b.location)})</span></span>`).join("")}</div>
+          </div>` : ""}
+
+          <div class="inv-cat-title">Crafting Materials &amp; Trade Goods (${mats.length})</div>
+          ${mats.length ? `
+            <div class="table-wrap"><table>
+              <thead><tr><th>Material</th><th>Total</th><th>Where Stored</th></tr></thead>
+              <tbody>${mats.slice(0, 80).map(m => `
+                <tr>
+                  <td><strong>${esc(m.name)}</strong></td>
+                  <td><span class="pill pill-blue">x${esc(m.total)}</span></td>
+                  <td class="card-sub">${asArray(m.holders).map(h => `${esc(h.location)}: ${esc(h.count)}`).join(" • ")}</td>
+                </tr>`).join("")}</tbody>
+            </table></div>
+          ` : `<div class="empty-state">No matching trade goods across saved characters.</div>`}
+        </div>
+
+        <div class="card col-6">
+          <div class="card-head"><h3 class="card-title">Saved Macros</h3><span class="pill">${gMacros.length} account / ${cMacros.length} char</span></div>
+          ${cMacros.length ? `<div class="inv-cat-title">Character Macros</div>${cMacros.map(m => `<div class="macro-box"><strong>${esc(m.name)}</strong><pre>${esc(m.body)}</pre></div>`).join("")}` : ""}
+          ${gMacros.length ? `<div class="inv-cat-title mt-10">Account Macros</div>${gMacros.map(m => `<div class="macro-box"><strong>${esc(m.name)}</strong><pre>${esc(m.body)}</pre></div>`).join("")}` : ""}
+          ${!gMacros.length && !cMacros.length ? `<div class="empty-state">No macros captured in this snapshot.</div>` : ""}
+        </div>
+
+        <div class="card col-6">
+          <div class="card-head"><h3 class="card-title">Enabled Addons &amp; Action Bar</h3><span class="pill">${addons.length} addons</span></div>
+          ${addons.length ? `<div class="mb-10"><div class="inv-cat-title">Loaded Addons</div><div class="tag-list">${addons.map(a => `<span class="tag"><strong>${esc(a.name)}</strong>${a.version ? ` <span class="card-sub">v${esc(a.version)}</span>` : ""}</span>`).join("")}</div></div>` : ""}
+          ${asArray(ui?.actionBarSpells).length ? `<div><div class="inv-cat-title">Slotted Action Bar Spells (${asArray(ui.actionBarSpells).length})</div><div class="tag-list">${asArray(ui.actionBarSpells).map(s => `<span class="tag">${esc(s)}</span>`).join("")}</div></div>` : ""}
+          ${!addons.length && !asArray(ui?.actionBarSpells).length ? `<div class="empty-state">No UI/Addon data captured.</div>` : ""}
+        </div>
+      </div>
+    `;
+  }
+
+  // --- TAB 8: AI EXPORT BUILDER ---
+  function generateExportOutput(snap) {
+    if (state.exportFormat === "json") {
+      const filtered = { addon: snap.addon || "LuckyExport", version: snap.version || "1.5.8", game: snap.game || "WoW: Forever" };
+      for (const s of SECTIONS) {
+        if (!state.exportInclude[s.key]) continue;
+        if (s.key === "professions") filtered.skills = snap.skills;
+        else if (s.key === "spells") filtered.utilitySpells = snap.utilitySpells;
+        else if (s.key === "recipes") continue;
+        else if (snap[s.key] !== undefined) filtered[s.key] = snap[s.key];
+      }
+      return JSON.stringify(filtered, null, 2);
+    }
+    return buildMarkdown(snap, state.exportInclude);
+  }
+
+  function renderExportTab(snap) {
+    const output = generateExportOutput(snap);
+    return `
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-title">AI Export &amp; Raw File Builder</h3>
+            <div class="card-sub">Regenerate clean Markdown or JSON from your loaded LuckyExport.lua—toggle sections, copy, or download.</div>
+          </div>
+          <div class="row-flex">
+            <button class="btn btn-sm ${state.exportFormat === "markdown" ? "btn-primary" : ""}" id="btnExpMD">Markdown</button>
+            <button class="btn btn-sm ${state.exportFormat === "json" ? "btn-primary" : ""}" id="btnExpJSON">Formatted JSON</button>
+            <button class="btn btn-sm" id="btnExpAll">All On</button>
+            <button class="btn btn-sm" id="btnExpCompact">Compact Chat</button>
+          </div>
+        </div>
+        <div class="check-grid">
+          ${SECTIONS.map(s => `<label class="check-item"><input type="checkbox" data-exp-key="${s.key}" ${state.exportInclude[s.key] ? "checked" : ""}><span>${esc(s.label)}</span></label>`).join("")}
+        </div>
+        <textarea id="exportOutBox" class="export-textarea" readonly>${esc(output)}</textarea>
+        <div class="row-flex mt-10" style="justify-content:space-between;">
+          <span class="card-sub">${output.length.toLocaleString()} characters</span>
+          <div class="row-flex">
+            <button class="btn btn-primary" id="btnExpCopy">Copy to Clipboard</button>
+            <button class="btn" id="btnExpDownload">Download ${state.exportFormat === "json" ? ".json" : ".md"}</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderMarkdownView() {
+    const q = (el("mdSearch").value || "").trim().toLowerCase();
+    const lines = state.rawMarkdown.split(/\r?\n/);
+    let html = "", inList = false;
+    const closeList = () => { if (inList) { html += "</ul>"; inList = false; } };
+    for (const raw of lines) {
+      if (q && !raw.startsWith("#") && !raw.toLowerCase().includes(q)) continue;
+      const line = raw.trim();
+      if (!line) { closeList(); continue; }
+      const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+      if (line.startsWith("### ")) { closeList(); html += `<h3>${fmt(line.slice(4))}</h3>`; }
+      else if (line.startsWith("## ")) { closeList(); html += `<h2>${fmt(line.slice(3))}</h2>`; }
+      else if (line.startsWith("# ")) { closeList(); html += `<h1>${fmt(line.slice(2))}</h1>`; }
+      else if (line.startsWith("- ")) { if (!inList) { html += "<ul>"; inList = true; } html += `<li>${fmt(line.slice(2))}</li>`; }
+      else { closeList(); html += `<p>${fmt(line)}</p>`; }
+    }
+    closeList();
+    el("mdRendered").innerHTML = html || `<div class="empty-state">No lines matched filter.</div>`;
+  }
+
+  // =========================================================================
+  // 7. EVENT BINDINGS
+  // =========================================================================
+  function bindLiveInput(id, stateKey) {
+    const inp = el(id);
+    if (!inp) return;
+    inp.addEventListener("input", e => {
+      state[stateKey] = e.target.value;
+      const pos = e.target.selectionStart;
+      renderActiveTab();
+      const next = el(id);
+      if (next) { next.focus(); next.setSelectionRange(pos, pos); }
+    });
+  }
+
+  function bindTabEvents() {
+    document.querySelectorAll("[data-switch-char]").forEach(row => {
+      row.addEventListener("click", () => {
+        const key = row.getAttribute("data-switch-char");
+        if (state.characters[key]) { state.currentKey = key; renderAll(); }
+      });
+    });
+
+    const btnLoadout = el("btnCopyLoadout");
+    if (btnLoadout) {
+      btnLoadout.addEventListener("click", () => {
+        const s = getSnap().talents?.loadoutString;
+        if (s) navigator.clipboard.writeText(s).then(() => showToast("Talent loadout string copied!"));
+      });
+    }
+
+    const chkRep = el("chkRepNeutral");
+    if (chkRep) chkRep.addEventListener("change", e => { state.repShowNeutral = e.target.checked; renderActiveTab(); });
+
+    bindLiveInput("questLookupInput", "questIdLookup");
+    bindLiveInput("invSearchInput", "invSearch");
+    bindLiveInput("profSearchInput", "profSearch");
+    bindLiveInput("collSearchInput", "collSearch");
+    bindLiveInput("ledgerSearchInput", "ledgerSearch");
+    bindLiveInput("exploreFilterInput", "exploreFilter");
+
+    if (el("btnExpMD")) {
+      el("btnExpMD").addEventListener("click", () => { state.exportFormat = "markdown"; renderActiveTab(); });
+      el("btnExpJSON").addEventListener("click", () => { state.exportFormat = "json"; renderActiveTab(); });
+      el("btnExpAll").addEventListener("click", () => { SECTIONS.forEach(s => { state.exportInclude[s.key] = true; }); renderActiveTab(); });
+      el("btnExpCompact").addEventListener("click", () => {
+        const heavy = new Set(["completedQuests", "recipes", "interfaceInfo", "exploration", "altLedger", "wardrobe"]);
+        SECTIONS.forEach(s => { state.exportInclude[s.key] = !heavy.has(s.key); });
+        state.exportFormat = "markdown";
+        renderActiveTab();
+      });
+      document.querySelectorAll("[data-exp-key]").forEach(cb => {
+        cb.addEventListener("change", e => { state.exportInclude[cb.getAttribute("data-exp-key")] = e.target.checked; renderActiveTab(); });
+      });
+      el("btnExpCopy").addEventListener("click", () => {
+        navigator.clipboard.writeText(el("exportOutBox").value).then(() => showToast("Copied export to clipboard!"));
+      });
+      el("btnExpDownload").addEventListener("click", () => {
+        const snap = getSnap();
+        const text = el("exportOutBox").value;
+        const ext = state.exportFormat === "json" ? "json" : "md";
+        const safeName = formatFullName(snap.overview, "character").replace(/[^a-z0-9_-]/gi, "_");
+        const blob = new Blob([text], { type: state.exportFormat === "json" ? "application/json" : "text/markdown" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `LuckyExport_${safeName}.${ext}`;
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast(`Downloaded LuckyExport_${safeName}.${ext}`);
+      });
+    }
+  }
+
+  function handleFile(file) {
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => loadTextContent(String(reader.result || ""), file.name);
+    reader.readAsText(file);
+  }
+
+  el("btnOpenFile").addEventListener("click", () => el("fileInput").click());
+  el("btnDropBrowse").addEventListener("click", () => el("fileInput").click());
+  el("fileInput").addEventListener("change", e => {
+    if (e.target.files && e.target.files[0]) { handleFile(e.target.files[0]); e.target.value = ""; }
+  });
+
+  el("charSelect").addEventListener("change", e => { state.currentKey = e.target.value; renderAll(); });
+
+  const openPaste = () => { el("pasteModal").classList.add("open"); el("pasteInput").value = ""; el("pasteInput").focus(); };
+  el("btnPaste").addEventListener("click", openPaste);
+  el("btnDropPaste").addEventListener("click", openPaste);
+  el("btnPasteCancel").addEventListener("click", () => el("pasteModal").classList.remove("open"));
+  el("pasteModal").addEventListener("click", e => { if (e.target === el("pasteModal")) el("pasteModal").classList.remove("open"); });
+  el("btnPasteLoad").addEventListener("click", () => {
+    const txt = el("pasteInput").value;
+    el("pasteModal").classList.remove("open");
+    loadTextContent(txt, "Pasted Export");
+  });
+
+
+  document.querySelectorAll("#tabBar .tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => { state.activeTab = btn.dataset.tab; renderActiveTab(); });
+  });
+
+  el("mdSearch").addEventListener("input", renderMarkdownView);
+  el("btnMdCopy").addEventListener("click", () => {
+    navigator.clipboard.writeText(state.rawMarkdown).then(() => showToast("Copied raw Markdown!"));
+  });
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    el("btnTheme").textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
+    try { localStorage.setItem("luckyexport_theme", theme); } catch (_) {}
+  }
+  try {
+    const savedTheme = localStorage.getItem("luckyexport_theme");
+    if (savedTheme === "light" || savedTheme === "dark") applyTheme(savedTheme);
+  } catch (_) {}
+  el("btnTheme").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme") || "dark";
+    applyTheme(cur === "dark" ? "light" : "dark");
+  });
+
+  const dz = el("landingSection");
+  window.addEventListener("dragover", e => { e.preventDefault(); dz.classList.add("dragover"); });
+  window.addEventListener("dragleave", e => { if (e.relatedTarget === null) dz.classList.remove("dragover"); });
+  window.addEventListener("drop", e => {
+    e.preventDefault();
+    dz.classList.remove("dragover");
+    if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]);
+  });
+})();
+</script>
+</body>
+</html>
